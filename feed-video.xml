@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Edgar's Life (Video)</title>
+    <itunes:subtitle>Voice memos by Edgar de la Cruz</itunes:subtitle>
+    <link>https://de0la0cruz.github.io/edgars-life-feed/</link>
+    <atom:link href="https://de0la0cruz.github.io/edgars-life-feed/feed-video.xml" rel="self" type="application/rss+xml"/>
+    <description>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</description>
+    <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:42:30 +0000</lastBuildDate>
+    <itunes:author>Edgar de la Cruz</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Personal Journals"/>
+    </itunes:category>
+    <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/edgars-life-feed/cover.jpg</url>
+      <title>Edgar's Life (Video)</title>
+      <link>https://de0la0cruz.github.io/edgars-life-feed/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+  </channel>
+</rss>
