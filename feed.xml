@@ -28,7 +28,7 @@
       <link>https://de0la0cruz.github.io/edgars-life-feed/</link>
     </image>
     <itunes:type>episodic</itunes:type>
-    <itunes:explicit>false</itunes:explicit>
+    <itunes:explicit>true</itunes:explicit>
     <item>
       <title>Pâques — Voice Memo 254</title>
       <itunes:title>Pâques</itunes:title>
@@ -45,7 +45,7 @@ Voice memo, June 5, 2019.</itunes:summary>
       <itunes:episode>155</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>266</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -64,7 +64,7 @@ Voice memo, June 1, 2019.</itunes:summary>
       <itunes:episode>154</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>60</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -83,7 +83,7 @@ Voice memo, December 19, 2018.</itunes:summary>
       <itunes:episode>153</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>424</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -98,7 +98,7 @@ Voice memo, December 19, 2018.</itunes:summary>
       <itunes:episode>152</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>386</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -117,7 +117,7 @@ Voice memo, September 18, 2018.</itunes:summary>
       <itunes:episode>151</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>206</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -136,7 +136,7 @@ Voice memo, September 18, 2018.</itunes:summary>
       <itunes:episode>150</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -155,7 +155,7 @@ Voice memo, September 12, 2018.</itunes:summary>
       <itunes:episode>149</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -174,7 +174,7 @@ Voice memo, September 12, 2018.</itunes:summary>
       <itunes:episode>148</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -193,7 +193,7 @@ Voice memo, September 12, 2018.</itunes:summary>
       <itunes:episode>147</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -212,7 +212,7 @@ Voice memo, September 1, 2018.</itunes:summary>
       <itunes:episode>146</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>222</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -231,7 +231,7 @@ Voice memo, August 29, 2018.</itunes:summary>
       <itunes:episode>145</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -250,7 +250,7 @@ Voice memo, August 23, 2018.</itunes:summary>
       <itunes:episode>144</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>117</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -269,7 +269,7 @@ Voice memo, August 23, 2018.</itunes:summary>
       <itunes:episode>143</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>160</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -288,7 +288,7 @@ Voice memo, August 20, 2018.</itunes:summary>
       <itunes:episode>142</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -307,7 +307,7 @@ Voice memo, August 15, 2018.</itunes:summary>
       <itunes:episode>141</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -326,7 +326,7 @@ Voice memo, August 15, 2018.</itunes:summary>
       <itunes:episode>140</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -345,7 +345,7 @@ Voice memo, August 14, 2018.</itunes:summary>
       <itunes:episode>139</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>233</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -364,7 +364,7 @@ Voice memo, August 14, 2018.</itunes:summary>
       <itunes:episode>138</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>161</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -379,7 +379,7 @@ Voice memo, August 14, 2018.</itunes:summary>
       <itunes:episode>137</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>474</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -398,7 +398,7 @@ Voice memo, August 11, 2018.</itunes:summary>
       <itunes:episode>136</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -417,7 +417,7 @@ Voice memo, August 9, 2018.</itunes:summary>
       <itunes:episode>135</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -436,7 +436,7 @@ Voice memo, August 9, 2018.</itunes:summary>
       <itunes:episode>134</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>119</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -455,7 +455,7 @@ Voice memo, August 5, 2018.</itunes:summary>
       <itunes:episode>133</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>164</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -474,7 +474,7 @@ Voice memo, August 3, 2018.</itunes:summary>
       <itunes:episode>132</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>93</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -493,7 +493,7 @@ Voice memo, August 3, 2018.</itunes:summary>
       <itunes:episode>131</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>132</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -508,7 +508,7 @@ Voice memo, August 3, 2018.</itunes:summary>
       <itunes:episode>130</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>950</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -527,7 +527,7 @@ Voice memo, July 31, 2018.</itunes:summary>
       <itunes:episode>129</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -546,7 +546,7 @@ Voice memo, July 22, 2018.</itunes:summary>
       <itunes:episode>128</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>229</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -561,7 +561,7 @@ Voice memo, July 22, 2018.</itunes:summary>
       <itunes:episode>127</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>584</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -580,7 +580,7 @@ Voice memo, July 21, 2018.</itunes:summary>
       <itunes:episode>126</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>353</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -599,7 +599,7 @@ Voice memo, July 20, 2018.</itunes:summary>
       <itunes:episode>125</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>324</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -618,7 +618,7 @@ Voice memo, July 20, 2018.</itunes:summary>
       <itunes:episode>124</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -637,7 +637,7 @@ Voice memo, July 20, 2018.</itunes:summary>
       <itunes:episode>123</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>41</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -656,7 +656,7 @@ Voice memo, July 3, 2018.</itunes:summary>
       <itunes:episode>122</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -675,7 +675,7 @@ Voice memo, July 3, 2018.</itunes:summary>
       <itunes:episode>121</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -694,7 +694,7 @@ Voice memo, July 3, 2018.</itunes:summary>
       <itunes:episode>120</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>202</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -713,7 +713,7 @@ Voice memo, June 26, 2018.</itunes:summary>
       <itunes:episode>119</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -732,7 +732,7 @@ Voice memo, June 26, 2018.</itunes:summary>
       <itunes:episode>118</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -751,7 +751,7 @@ Voice memo, June 12, 2018.</itunes:summary>
       <itunes:episode>117</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>148</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -770,7 +770,7 @@ Voice memo, June 9, 2018.</itunes:summary>
       <itunes:episode>116</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>117</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -789,7 +789,7 @@ Voice memo, June 8, 2018.</itunes:summary>
       <itunes:episode>115</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -808,7 +808,7 @@ Voice memo, June 8, 2018.</itunes:summary>
       <itunes:episode>114</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -827,7 +827,7 @@ Voice memo, May 28, 2018.</itunes:summary>
       <itunes:episode>113</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -846,7 +846,7 @@ Voice memo, May 24, 2018.</itunes:summary>
       <itunes:episode>112</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>187</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -865,7 +865,7 @@ Voice memo, May 23, 2018.</itunes:summary>
       <itunes:episode>111</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -884,7 +884,7 @@ Voice memo, May 19, 2018.</itunes:summary>
       <itunes:episode>110</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>116</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -903,7 +903,7 @@ Voice memo, May 10, 2018.</itunes:summary>
       <itunes:episode>109</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>133</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -922,7 +922,7 @@ Voice memo, May 5, 2018.</itunes:summary>
       <itunes:episode>108</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -941,7 +941,7 @@ Voice memo, May 2, 2018.</itunes:summary>
       <itunes:episode>107</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>153</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -960,7 +960,7 @@ Voice memo, April 25, 2018.</itunes:summary>
       <itunes:episode>106</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>453</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -979,7 +979,7 @@ Voice memo, April 20, 2018.</itunes:summary>
       <itunes:episode>105</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>261</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -998,7 +998,7 @@ Voice memo, April 4, 2018.</itunes:summary>
       <itunes:episode>104</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>172</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1017,7 +1017,7 @@ Voice memo, March 28, 2018.</itunes:summary>
       <itunes:episode>103</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>110</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1036,7 +1036,7 @@ Voice memo, March 27, 2018.</itunes:summary>
       <itunes:episode>102</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>75</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1055,7 +1055,7 @@ Voice memo, March 24, 2018.</itunes:summary>
       <itunes:episode>101</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1074,7 +1074,7 @@ Voice memo, March 18, 2018.</itunes:summary>
       <itunes:episode>100</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>129</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1093,7 +1093,7 @@ Voice memo, March 15, 2018.</itunes:summary>
       <itunes:episode>99</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>145</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1112,7 +1112,7 @@ Voice memo, March 15, 2018.</itunes:summary>
       <itunes:episode>98</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1131,7 +1131,7 @@ Voice memo, March 15, 2018.</itunes:summary>
       <itunes:episode>97</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>141</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1150,7 +1150,7 @@ Voice memo, March 15, 2018.</itunes:summary>
       <itunes:episode>96</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>129</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1169,7 +1169,7 @@ Voice memo, March 14, 2018.</itunes:summary>
       <itunes:episode>95</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>64</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1188,7 +1188,7 @@ Voice memo, March 5, 2018.</itunes:summary>
       <itunes:episode>94</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1207,7 +1207,7 @@ Voice memo, February 24, 2018.</itunes:summary>
       <itunes:episode>93</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>154</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1226,7 +1226,7 @@ Voice memo, February 21, 2018.</itunes:summary>
       <itunes:episode>92</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>99</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1245,7 +1245,7 @@ Voice memo, February 20, 2018.</itunes:summary>
       <itunes:episode>91</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>169</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1264,7 +1264,7 @@ Voice memo, February 11, 2018.</itunes:summary>
       <itunes:episode>90</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>207</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1283,7 +1283,7 @@ Voice memo, February 7, 2018.</itunes:summary>
       <itunes:episode>89</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>171</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1302,7 +1302,7 @@ Voice memo, February 6, 2018.</itunes:summary>
       <itunes:episode>88</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>70</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1321,7 +1321,7 @@ Voice memo, February 6, 2018.</itunes:summary>
       <itunes:episode>87</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>107</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1340,7 +1340,7 @@ Voice memo, January 30, 2018.</itunes:summary>
       <itunes:episode>86</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>69</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1359,7 +1359,7 @@ Voice memo, January 28, 2018.</itunes:summary>
       <itunes:episode>85</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>88</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1378,7 +1378,7 @@ Voice memo, January 21, 2018.</itunes:summary>
       <itunes:episode>84</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>231</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1397,7 +1397,7 @@ Voice memo, January 21, 2018.</itunes:summary>
       <itunes:episode>83</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>100</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1416,7 +1416,7 @@ Voice memo, January 21, 2018.</itunes:summary>
       <itunes:episode>82</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>76</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1435,7 +1435,7 @@ Voice memo, January 15, 2018.</itunes:summary>
       <itunes:episode>81</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1454,7 +1454,7 @@ Voice memo, January 15, 2018.</itunes:summary>
       <itunes:episode>80</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1473,7 +1473,7 @@ Voice memo, January 7, 2018.</itunes:summary>
       <itunes:episode>79</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>209</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1492,7 +1492,7 @@ Voice memo, January 7, 2018.</itunes:summary>
       <itunes:episode>78</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1511,7 +1511,7 @@ Voice memo, December 28, 2017.</itunes:summary>
       <itunes:episode>77</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>102</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1530,7 +1530,7 @@ Voice memo, December 20, 2017.</itunes:summary>
       <itunes:episode>76</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>100</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1549,7 +1549,7 @@ Voice memo, December 18, 2017.</itunes:summary>
       <itunes:episode>75</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>104</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1568,7 +1568,7 @@ Voice memo, December 17, 2017.</itunes:summary>
       <itunes:episode>74</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>86</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1587,7 +1587,7 @@ Voice memo, December 17, 2017.</itunes:summary>
       <itunes:episode>73</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>326</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1602,7 +1602,7 @@ Voice memo, December 17, 2017.</itunes:summary>
       <itunes:episode>72</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>412</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1621,7 +1621,7 @@ Voice memo, December 9, 2017.</itunes:summary>
       <itunes:episode>71</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>366</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1640,7 +1640,7 @@ Voice memo, December 8, 2017.</itunes:summary>
       <itunes:episode>70</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>110</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1659,7 +1659,7 @@ Voice memo, December 8, 2017.</itunes:summary>
       <itunes:episode>69</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>106</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1678,7 +1678,7 @@ Voice memo, December 2, 2017.</itunes:summary>
       <itunes:episode>68</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>73</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1697,7 +1697,7 @@ Voice memo, November 21, 2017.</itunes:summary>
       <itunes:episode>67</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>197</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1712,7 +1712,7 @@ Voice memo, November 21, 2017.</itunes:summary>
       <itunes:episode>66</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>591</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1731,7 +1731,7 @@ Voice memo, November 14, 2017.</itunes:summary>
       <itunes:episode>65</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>91</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1750,7 +1750,7 @@ Voice memo, November 14, 2017.</itunes:summary>
       <itunes:episode>64</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>356</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1769,7 +1769,7 @@ Voice memo, November 13, 2017.</itunes:summary>
       <itunes:episode>63</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>305</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1788,7 +1788,7 @@ Voice memo, November 6, 2017.</itunes:summary>
       <itunes:episode>62</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>195</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1807,7 +1807,7 @@ Voice memo, November 6, 2017.</itunes:summary>
       <itunes:episode>61</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>210</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1826,7 +1826,7 @@ Voice memo, October 29, 2017.</itunes:summary>
       <itunes:episode>60</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>77</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1845,7 +1845,7 @@ Voice memo, October 27, 2017.</itunes:summary>
       <itunes:episode>59</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1864,7 +1864,7 @@ Voice memo, October 25, 2017.</itunes:summary>
       <itunes:episode>58</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>215</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1883,7 +1883,7 @@ Voice memo, October 19, 2017.</itunes:summary>
       <itunes:episode>57</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1902,7 +1902,7 @@ Voice memo, October 13, 2017.</itunes:summary>
       <itunes:episode>56</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>66</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1917,7 +1917,7 @@ Voice memo, October 13, 2017.</itunes:summary>
       <itunes:episode>55</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>276</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1932,7 +1932,7 @@ Voice memo, October 13, 2017.</itunes:summary>
       <itunes:episode>54</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>422</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1951,7 +1951,7 @@ Voice memo, September 28, 2017.</itunes:summary>
       <itunes:episode>53</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>114</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1966,7 +1966,7 @@ Voice memo, September 28, 2017.</itunes:summary>
       <itunes:episode>52</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>584</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -1985,7 +1985,7 @@ Voice memo, August 20, 2017.</itunes:summary>
       <itunes:episode>51</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>171</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2000,7 +2000,7 @@ Voice memo, August 20, 2017.</itunes:summary>
       <itunes:episode>50</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>372</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2019,7 +2019,7 @@ Voice memo, August 19, 2017.</itunes:summary>
       <itunes:episode>49</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>131</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2038,7 +2038,7 @@ Voice memo, August 19, 2017.</itunes:summary>
       <itunes:episode>48</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>90</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2057,7 +2057,7 @@ Voice memo, August 18, 2017.</itunes:summary>
       <itunes:episode>47</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>243</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2076,7 +2076,7 @@ Voice memo, August 11, 2017.</itunes:summary>
       <itunes:episode>46</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>114</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2095,7 +2095,7 @@ Voice memo, August 9, 2017.</itunes:summary>
       <itunes:episode>45</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>103</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2114,7 +2114,7 @@ Voice memo, August 9, 2017.</itunes:summary>
       <itunes:episode>44</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>189</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2133,7 +2133,7 @@ Voice memo, August 4, 2017.</itunes:summary>
       <itunes:episode>43</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>65</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2152,7 +2152,7 @@ Voice memo, July 26, 2017.</itunes:summary>
       <itunes:episode>42</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>372</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2171,7 +2171,7 @@ Voice memo, July 21, 2017.</itunes:summary>
       <itunes:episode>41</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>231</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2190,7 +2190,7 @@ Voice memo, July 19, 2017.</itunes:summary>
       <itunes:episode>40</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>60</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2209,7 +2209,7 @@ Voice memo, July 18, 2017.</itunes:summary>
       <itunes:episode>39</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>80</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2228,7 +2228,7 @@ Voice memo, July 18, 2017.</itunes:summary>
       <itunes:episode>38</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>142</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2247,7 +2247,7 @@ Voice memo, July 14, 2017.</itunes:summary>
       <itunes:episode>37</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>249</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2266,7 +2266,7 @@ Voice memo, June 23, 2017.</itunes:summary>
       <itunes:episode>36</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>86</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2285,7 +2285,7 @@ Voice memo, June 22, 2017.</itunes:summary>
       <itunes:episode>35</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>305</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2304,7 +2304,7 @@ Voice memo, June 20, 2017.</itunes:summary>
       <itunes:episode>34</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>298</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2323,7 +2323,7 @@ Voice memo, June 8, 2017.</itunes:summary>
       <itunes:episode>33</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>88</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2342,7 +2342,7 @@ Voice memo, June 8, 2017.</itunes:summary>
       <itunes:episode>32</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>204</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2361,7 +2361,7 @@ Voice memo, May 15, 2017.</itunes:summary>
       <itunes:episode>31</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>352</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2380,7 +2380,7 @@ Voice memo, April 27, 2017.</itunes:summary>
       <itunes:episode>30</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>215</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2399,7 +2399,7 @@ Voice memo, April 26, 2017.</itunes:summary>
       <itunes:episode>29</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>90</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2418,7 +2418,7 @@ Voice memo, April 25, 2017.</itunes:summary>
       <itunes:episode>28</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>108</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2437,7 +2437,7 @@ Voice memo, April 25, 2017.</itunes:summary>
       <itunes:episode>27</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>54</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2452,7 +2452,7 @@ Voice memo, April 25, 2017.</itunes:summary>
       <itunes:episode>26</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>363</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2471,7 +2471,7 @@ Voice memo, April 21, 2017.</itunes:summary>
       <itunes:episode>25</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>104</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2490,7 +2490,7 @@ Voice memo, April 21, 2017.</itunes:summary>
       <itunes:episode>24</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2509,7 +2509,7 @@ Voice memo, April 19, 2017.</itunes:summary>
       <itunes:episode>23</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2528,7 +2528,7 @@ Voice memo, April 18, 2017.</itunes:summary>
       <itunes:episode>22</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>481</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2547,7 +2547,7 @@ Voice memo, April 18, 2017.</itunes:summary>
       <itunes:episode>21</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>134</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2566,7 +2566,7 @@ Voice memo, April 18, 2017.</itunes:summary>
       <itunes:episode>20</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>275</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2585,7 +2585,7 @@ Voice memo, April 18, 2017.</itunes:summary>
       <itunes:episode>19</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>17</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2604,7 +2604,7 @@ Voice memo, April 11, 2017.</itunes:summary>
       <itunes:episode>18</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>17</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2623,7 +2623,7 @@ Voice memo, April 10, 2017.</itunes:summary>
       <itunes:episode>17</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>132</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2642,7 +2642,7 @@ Voice memo, April 10, 2017.</itunes:summary>
       <itunes:episode>16</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>148</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2661,7 +2661,7 @@ Voice memo, March 15, 2017.</itunes:summary>
       <itunes:episode>15</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>278</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2676,7 +2676,7 @@ Voice memo, March 15, 2017.</itunes:summary>
       <itunes:episode>14</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>414</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2695,7 +2695,7 @@ Voice memo, March 14, 2017.</itunes:summary>
       <itunes:episode>13</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2714,7 +2714,7 @@ Voice memo, March 14, 2017.</itunes:summary>
       <itunes:episode>12</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2733,7 +2733,7 @@ Voice memo, March 11, 2017.</itunes:summary>
       <itunes:episode>11</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>212</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2752,7 +2752,7 @@ Voice memo, March 11, 2017.</itunes:summary>
       <itunes:episode>10</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>87</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2771,7 +2771,7 @@ Voice memo, February 17, 2017.</itunes:summary>
       <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2790,7 +2790,7 @@ Voice memo, February 11, 2017.</itunes:summary>
       <itunes:episode>8</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2809,7 +2809,7 @@ Voice memo, October 27, 2016.</itunes:summary>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>64</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2828,7 +2828,7 @@ Voice memo, October 21, 2016.</itunes:summary>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>115</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2847,7 +2847,7 @@ Voice memo, October 20, 2016.</itunes:summary>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>153</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2866,7 +2866,7 @@ Voice memo, October 20, 2016.</itunes:summary>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2881,7 +2881,7 @@ Voice memo, October 20, 2016.</itunes:summary>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>151</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2896,7 +2896,7 @@ Voice memo, October 20, 2016.</itunes:summary>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>133</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
@@ -2911,7 +2911,7 @@ Voice memo, October 20, 2016.</itunes:summary>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>179</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
   </channel>
