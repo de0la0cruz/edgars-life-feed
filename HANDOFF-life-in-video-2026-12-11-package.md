@@ -5,7 +5,7 @@ This package has the original handoff followed by one addendum. Read the origina
 
 ---
 # PART 1: ORIGINAL HANDOFF
-You are the Grok Build agent that now owns this build. Read this file fully, then start. Update STATUS.md as you go.
+You are the Grok agent that now owns this build. Read this file fully, then start. Update STATUS.md as you go.
 
 ## Goal (Edgar's words, paraphrased)
 Name the Apple video podcast **"Edgar's Life in Video"**. Each episode's video is **muted footage of Edgar himself that runs exactly as long as that episode's audio**. Edgar has few videos but a lot of total video length, so cut by SEGMENT, not by video: for a 10-minute episode take intervals (from different videos and different points in them) that add up to 10:00. Log every used interval (Photos asset id or filename, start and end seconds) in three places: an audit ledger, the Cosmos hash-chain ledger, and the git tree. Over time the whole of every video gets used, and **no interval is ever used twice**.
