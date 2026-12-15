@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 14:01:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:20:09 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,47 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 276 — July 22, 2019</title>
+      <itunes:title>Voice Memo 276 — July 22, 2019</itunes:title>
+      <description>Tout seul comme magicien,
+dans sa chambre,
+récitant sa poésie.
+Tout seul dans sa chambre,
+récitant la poésie.
+Il se livre
+aux fureurs
+de son imagination propre
+pour s’élever
+au-dessous de soi-même,
+pour en devenir
+tout ce qu’il peut être.
+
+Voice memo, July 22, 2019.</description>
+      <itunes:summary>Tout seul comme magicien,
+dans sa chambre,
+récitant sa poésie.
+Tout seul dans sa chambre,
+récitant la poésie.
+Il se livre
+aux fureurs
+de son imagination propre
+pour s’élever
+au-dessous de soi-même,
+pour en devenir
+tout ce qu’il peut être.
+
+Voice memo, July 22, 2019.</itunes:summary>
+      <pubDate>Mon, 22 Jul 2019 22:31:24 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm276.mp4" length="11372410" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm276</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>162</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>35</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Home 43 — Voice Memo 271</title>
       <itunes:title>Home 43</itunes:title>
@@ -497,6 +538,141 @@ Voice memo, June 1, 2019.</itunes:summary>
       <itunes:episode>154</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>60</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 201 — February 10, 2019</title>
+      <itunes:title>Voice Memo 201 — February 10, 2019</itunes:title>
+      <description>Nietzsche by Martin Heidegger,
+Part 1,
+Chapter 1, Part 2.
+Abstract thinking of feast,
+the highest form
+of human existence?
+Indeed, but at the time,
+we must observe how Nietzsche
+views the essence of the feast
+in such a way that he can
+think of it only on the basis
+of his fundamental conception
+of all being,
+will to power.
+The feast implies pride,
+exuberance, frivolity,
+mockery of all earnestness
+and respectability,
+a divine affirmation of oneself,
+out of an animal plenitude
+of imperfection,
+all obvious states
+to which the Christian
+may not honestly say yes.
+The feast is paganism
+par excellence.
+For that reason, we might add,
+the feast of thinking
+never takes place in Christianity.
+That is to say,
+there is no Christian philosophy.
+There is no true philosophy
+that could be determined
+anywhere else than
+from within itself.
+There is no true philosophy
+that could be determined
+anywhere else than
+from within itself.
+For that same reason,
+there is no pagan philosophy
+in as much as anything pagan
+is also still something Christian,
+the counter-Christian.
+The Greek poets and thinkers
+can hardly be designated as pagan.
+Feasts require long
+and painstaking preparation.
+This semester we want
+to prepare ourselves for the feast
+even if we do not make it
+as far as the celebration,
+even if we only catch a glimpse
+of that preliminary festivities
+at the Feast of Thinking,
+experiencing what
+meditative thought is
+and what is meant to be
+at home in genuine questioning.
+
+Voice memo, February 10, 2019.</description>
+      <itunes:summary>Nietzsche by Martin Heidegger,
+Part 1,
+Chapter 1, Part 2.
+Abstract thinking of feast,
+the highest form
+of human existence?
+Indeed, but at the time,
+we must observe how Nietzsche
+views the essence of the feast
+in such a way that he can
+think of it only on the basis
+of his fundamental conception
+of all being,
+will to power.
+The feast implies pride,
+exuberance, frivolity,
+mockery of all earnestness
+and respectability,
+a divine affirmation of oneself,
+out of an animal plenitude
+of imperfection,
+all obvious states
+to which the Christian
+may not honestly say yes.
+The feast is paganism
+par excellence.
+For that reason, we might add,
+the feast of thinking
+never takes place in Christianity.
+That is to say,
+there is no Christian philosophy.
+There is no true philosophy
+that could be determined
+anywhere else than
+from within itself.
+There is no true philosophy
+that could be determined
+anywhere else than
+from within itself.
+For that same reason,
+there is no pagan philosophy
+in as much as anything pagan
+is also still something Christian,
+the counter-Christian.
+The Greek poets and thinkers
+can hardly be designated as pagan.
+Feasts require long
+and painstaking preparation.
+This semester we want
+to prepare ourselves for the feast
+even if we do not make it
+as far as the celebration,
+even if we only catch a glimpse
+of that preliminary festivities
+at the Feast of Thinking,
+experiencing what
+meditative thought is
+and what is meant to be
+at home in genuine questioning.
+
+Voice memo, February 10, 2019.</itunes:summary>
+      <pubDate>Mon, 11 Feb 2019 03:01:46 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm201.mp4" length="43345285" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm201</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>161</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>127</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
