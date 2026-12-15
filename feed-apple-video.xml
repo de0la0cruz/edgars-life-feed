@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 17:53:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:46:19 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,63 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Nota de voz 334 — 15 de febrero de 2020</title>
+      <itunes:title>Nota de voz 334 — 15 de febrero de 2020</itunes:title>
+      <description>Yo sé que me quieres amar
+cuando encuentras nadie más.
+Yo solo sé me quieres tú sola
+agarrar de amor cuando no hay nadie más.
+
+Yo sé que me quieres como un pez pequeño querer
+cuando no quieres ver.
+Me quieres amar, a mí me pasa.
+
+Sé de cuánto amor, am…
+Sé de cuánto amor me algo quieres,
+tú solamente,
+cuando no hayas nadie más.
+
+Tú tan sola,
+la que me quiere,
+a mí únicamente solo, amar.
+Resiente sola tu amor de nadie quien amar.
+Cuando quizá no me quieres,
+sino amar de tu amor, de tu nada.
+
+Nota de voz, 15 de febrero de 2020.</description>
+      <itunes:summary>Yo sé que me quieres amar
+cuando encuentras nadie más.
+Yo solo sé me quieres tú sola
+agarrar de amor cuando no hay nadie más.
+
+Yo sé que me quieres como un pez pequeño querer
+cuando no quieres ver.
+Me quieres amar, a mí me pasa.
+
+Sé de cuánto amor, am…
+Sé de cuánto amor me algo quieres,
+tú solamente,
+cuando no hayas nadie más.
+
+Tú tan sola,
+la que me quiere,
+a mí únicamente solo, amar.
+Resiente sola tu amor de nadie quien amar.
+Cuando quizá no me quieres,
+sino amar de tu amor, de tu nada.
+
+Nota de voz, 15 de febrero de 2020.</itunes:summary>
+      <pubDate>Sat, 15 Feb 2020 23:09:06 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm334.mp4" length="24357561" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm334</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>168</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>70</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Nota de voz 333 — 12 de febrero de 2020</title>
       <itunes:title>Nota de voz 333 — 12 de febrero de 2020</itunes:title>
