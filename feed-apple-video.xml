@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 16:42:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:45:47 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,35 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 323 — December 23, 2019</title>
+      <itunes:title>Voice Memo 323 — December 23, 2019</itunes:title>
+      <description>The strife, the rivalry, the competition
+entered against the will and devoted to tasks
+that even the most gifted and skilled
+are thereby subjugated into this battle for form, dignity.
+In the end, you compete for what?
+And liberty is a word.
+
+Voice memo, December 23, 2019.</description>
+      <itunes:summary>The strife, the rivalry, the competition
+entered against the will and devoted to tasks
+that even the most gifted and skilled
+are thereby subjugated into this battle for form, dignity.
+In the end, you compete for what?
+And liberty is a word.
+
+Voice memo, December 23, 2019.</itunes:summary>
+      <pubDate>Tue, 24 Dec 2019 00:16:42 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm323.mp4" length="21495898" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm323</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>166</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>56</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 322 — 5. Dezember 2019</title>
       <itunes:title>Voice Memo 322 — 5. Dezember 2019</itunes:title>
