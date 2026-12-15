@@ -164,3 +164,9 @@ h2#title.long{font-size:clamp(23px,2.2vw,32px);max-height:4.7em;overflow-y:auto;
   #transHead h2{font-size:17px}
   #followLabel{font-size:12px}
 }
+
+.transActions{display:flex;gap:18px;align-items:center;color:var(--teal);font-size:13px}
+#wordsFile:hover,#wordsFile:focus-visible{text-decoration:underline;text-underline-offset:3px}
+#wordsFile:focus-visible{outline-color:var(--focus)}
+#transHead .section{flex-wrap:wrap;gap:8px}
+@media(max-width:550px){.transActions{font-size:12px;gap:11px}#followLabel{font-size:12px}.tools label{flex-basis:100%}}

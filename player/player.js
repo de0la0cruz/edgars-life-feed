@@ -94,7 +94,7 @@
     const n=visible.length;
     const size=n.toLocaleString('en-US');
     const total=data.length.toLocaleString('en-US');
-    $('count').textContent=(n===data.length?size:size+' of '+total)+' memos';
+    $('count').textContent=(n===data.length?size:size+' of '+total)+(n===1&&data.length===1?' memo':' memos');
     $('empty').hidden=!!n;
     $('first').disabled=$('last').disabled=!n;
   }
@@ -176,7 +176,7 @@
       if(hit&&audio.paused) scrollCue(hit,true);
     }
     $('transTitle').textContent=e.excerpt?'Transcript excerpt':'Transcript';
-    $('hint').textContent=(e.audio&&cues.length?'Select a line to play it. ':'')+'Podcast transcripts may omit or mishear words.';
+    $('hint').textContent=(e.audio&&cues.length?'Select a line to play it. ':'')+'Transcripts may omit or mishear words.';
   }
   function adjacent(dir) {
     for (let k=index+dir;k>=0&&k<data.length;k+=dir) if(data[k].audio) return k;
@@ -210,9 +210,23 @@
     $('next').disabled=adjacent(1)<0;
     $('unavailable').hidden=!!e.audio;
     audio.hidden=!e.audio;
+    const fileName='vm'+number(e.id);
     link('source',e.audio);
-    $('spotify').href=e.spotify;
-    $('youtube').href=e.youtube;
+    $('source').title='Download this recording';
+    if(e.lossless) {
+      $('source').href='https://raw.githubusercontent.com/de0la0cruz/edgars-life-feed/original-audio/'+fileName+'.m4a';
+      $('source').title='Download original Apple Lossless audio';
+    }
+    if(e.listen) $('source').title='Download original Apple Lossless audio';
+    $('source').lastChild.textContent=(e.lossless||e.listen)?'Lossless audio':'Audio';
+    link('wordsFile','player/text/'+fileName+'.txt');
+    $('wordsFile').download='Voice Memo '+number(e.id)+' - '+e.date+'.txt';
+    for(const network of ['spotify','youtube']) {
+      const a=$(network);
+      a.hidden=!e[network];
+      if(e[network]) a.href=e[network];
+      else a.removeAttribute('href');
+    }
     note('audioError','');
     if (e.audio) audio.src=url(e.listen||e.audio);
     else audio.removeAttribute('src');

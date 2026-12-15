@@ -12,9 +12,9 @@
 <meta property="og:image" content="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg">
 <link rel="alternate" type="application/rss+xml" title="Edgar’s Life · Audio" href="feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Edgar’s Life · Video" href="feed-video.xml">
-<link rel="stylesheet" href="player/player.css">
-<script defer src="player/selection.js"></script>
-<script defer src="player/player.js"></script>
+<link rel="stylesheet" href="player/player.css?v=2">
+<script defer src="player/selection.js?v=2"></script>
+<script defer src="player/player.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -39,7 +39,7 @@
 <div id="layout">
   <aside id="shelf" aria-label="Browse selected voice memos">
     <div class="filters">
-      <div class="section"><h2>Selected recordings</h2><button id="return" class="tool mobile" aria-label="Close recordings list"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+      <div class="section"><h2>Recordings</h2><button id="return" class="tool mobile" aria-label="Close recordings list"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
       <div class="field"><svg aria-hidden="true"><use href="#searchIcon"/></svg><input type="search" id="search" aria-label="Search by title, number, date or spoken words" placeholder="Search titles or transcripts" autocomplete="off" spellcheck="false"><kbd>/</kbd></div>
       <div class="mobile credit">Voice Memos by Edgar de la Cruz · <a href="feed.xml">Audio RSS</a> · <a href="feed-video.xml">Video RSS</a></div>
       <div class="narrow">
@@ -73,8 +73,8 @@
         <div id="audioError" role="status" hidden></div>
       </section>
       <div id="transHead">
-        <div class="section"><h2 id="transTitle">Transcript</h2><label id="followLabel" title="Keep the current line in view during playback"><input id="follow" type="checkbox" checked>Follow audio</label></div>
-        <div class="note" id="hint">Automatic transcripts can contain errors. Check the audio for exact wording.</div>
+        <div class="section"><h2 id="transTitle">Transcript</h2><div class="transActions"><a id="wordsFile" download>Save text</a><label id="followLabel" title="Keep the current line in view during playback"><input id="follow" type="checkbox" checked>Follow audio</label></div></div>
+        <div class="note" id="hint">Transcripts may contain errors. Check the recording for the exact words.</div>
         <div id="status" hidden></div>
       </div>
       <article tabindex="0" id="transcript" aria-label="Memo transcript"></article>
@@ -92,7 +92,7 @@
   </dl>
   <p>Search for a phrase, a date like 2016-10-19, or a memo number like #38. Choose a timestamp to hear that passage.</p>
   <p>Playback follows this selection from oldest to newest. Filters only change the list. Dates reflect the original recording day in Detroit.</p>
-  <p>Memo numbers follow the original collection, so there are gaps between some numbers.</p>
+  <p>Memo numbers follow the original collection. Choose Save text for a plain-text transcript of the current recording.</p>
 </dialog>
 </body>
 </html>
