@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 14:20:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:39:57 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,81 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 304 — August 27, 2019</title>
+      <itunes:title>Voice Memo 304 — August 27, 2019</itunes:title>
+      <description>Para los que quieren saber
+qué es el amor,
+aquí se lo digo.
+Todo bien simple.
+Simplemente.
+Yo sé que me quieres amar.
+Yo sé,
+yo sé que me quieres amar
+cuando encuentras nadie más.
+Yo solo sé me quieres,
+tú sola,
+agarrar de amor
+cuando no hay nadie más.
+Yo sé que me quieres
+como un pez pequeño querer,
+cuando no quieres ver.
+Me quieres amar,
+a mí me pasa.
+Sé de cuánto amor me algo quieres,
+tú solamente,
+cuando no hayas nadie más.
+Tú tan sola la que me quiere,
+a mí únicamente solo amar.
+Resiente sola tu amor
+de nadie quien amar,
+cuando quizá no me quieres
+sino amar
+de tu amor,
+de tu nada.
+
+Voice memo, August 27, 2019.</description>
+      <itunes:summary>Para los que quieren saber
+qué es el amor,
+aquí se lo digo.
+Todo bien simple.
+Simplemente.
+Yo sé que me quieres amar.
+Yo sé,
+yo sé que me quieres amar
+cuando encuentras nadie más.
+Yo solo sé me quieres,
+tú sola,
+agarrar de amor
+cuando no hay nadie más.
+Yo sé que me quieres
+como un pez pequeño querer,
+cuando no quieres ver.
+Me quieres amar,
+a mí me pasa.
+Sé de cuánto amor me algo quieres,
+tú solamente,
+cuando no hayas nadie más.
+Tú tan sola la que me quiere,
+a mí únicamente solo amar.
+Resiente sola tu amor
+de nadie quien amar,
+cuando quizá no me quieres
+sino amar
+de tu amor,
+de tu nada.
+
+Voice memo, August 27, 2019.</itunes:summary>
+      <pubDate>Tue, 27 Aug 2019 16:12:39 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm304.mp4" length="21582020" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm304</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>163</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>69</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 276 — July 22, 2019</title>
       <itunes:title>Voice Memo 276 — July 22, 2019</itunes:title>
