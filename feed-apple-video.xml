@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 16:45:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:53:09 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,53 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Nota de voz 333 — 12 de febrero de 2020</title>
+      <itunes:title>Nota de voz 333 — 12 de febrero de 2020</itunes:title>
+      <description>Como calla…
+Como…
+Como calla, tan suave, y exhala blancamente el claro viento.
+Así que, palma en el costado,
+palma tan como tierra enraizada por nopales,
+tan como por piel tierna manos rudas bienvenidas,
+se entrelacen día y noche.
+Toque que desfatiga porque vaga sonoro en la cima de piel,
+en la cual se enfunde la hermosura.
+En el pecho, la armonía del sentido clamoreo.
+Tan suave, ojos en ayuna, entre el desfile no visto,
+en la música silenciosa de húmedos jardines,
+la solidez franca de hombre y mujer,
+que de cada uno el cuerpo se suspira
+y se devuelve como olor de flor al aire.
+
+Nota de voz, 12 de febrero de 2020.</description>
+      <itunes:summary>Como calla…
+Como…
+Como calla, tan suave, y exhala blancamente el claro viento.
+Así que, palma en el costado,
+palma tan como tierra enraizada por nopales,
+tan como por piel tierna manos rudas bienvenidas,
+se entrelacen día y noche.
+Toque que desfatiga porque vaga sonoro en la cima de piel,
+en la cual se enfunde la hermosura.
+En el pecho, la armonía del sentido clamoreo.
+Tan suave, ojos en ayuna, entre el desfile no visto,
+en la música silenciosa de húmedos jardines,
+la solidez franca de hombre y mujer,
+que de cada uno el cuerpo se suspira
+y se devuelve como olor de flor al aire.
+
+Nota de voz, 12 de febrero de 2020.</itunes:summary>
+      <pubDate>Wed, 12 Feb 2020 14:49:05 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm333.mp4" length="27827482" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm333</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>167</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>75</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 323 — December 23, 2019</title>
       <itunes:title>Voice Memo 323 — December 23, 2019</itunes:title>
