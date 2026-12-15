@@ -1,1 +1,98 @@
-<!doctype html><meta charset="utf-8"><title>Edgar's Life</title><h1>Edgar's Life</h1><p>Voice memos by Edgar de la Cruz.</p><p><a href="feed.xml">Podcast RSS (audio)</a> · <a href="feed-video.xml">Video RSS</a></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Edgar’s Life · Voice Memos by Edgar de la Cruz</title>
+<meta name="description" content="A selection from Edgar de la Cruz’s voice memos, in the order he recorded them. Listen to his original recordings and search the transcripts.">
+<meta property="og:title" content="Edgar’s Life · Voice Memos">
+<meta property="og:description" content="Original recordings by Edgar de la Cruz, with searchable transcripts.">
+<meta property="og:image" content="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg">
+<link rel="alternate" type="application/rss+xml" title="Edgar’s Life · Audio" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Edgar’s Life · Video" href="feed-video.xml">
+<link rel="stylesheet" href="player/player.css">
+<script defer src="player/selection.js"></script>
+<script defer src="player/player.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="mark" viewBox="0 0 32 32"><path d="M3 14v5m5.2-10v14m5.2-19v24m5.2-17v10m5.2-14v18M29 13v6" stroke-width="3.1"/></symbol>
+  <symbol id="searchIcon" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M5 5v14m14-14L9 12l10 7Z"/></symbol>
+  <symbol id="forward" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  <symbol id="keys" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.3m3.7 0h.3m3.7 0h.3m3.7 0h.3M6 12h.3m3.7 0h.3m3.7 0h.3m3.7 0h.3M8 15h8"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M4 6h.5m-.5 6h.5M4 18h.5M9 6h12M9 12h12M9 18h12"/></symbol>
+  <symbol id="locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+</svg>
+<header>
+  <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Edgar’s Life</h1></div>
+  <div class="owner">Voice Memos by Edgar de la Cruz <span id="range"></span></div>
+  <nav class="feeds" aria-label="Subscribe">
+    <a href="feed.xml">Audio RSS</a><a href="feed-video.xml">Video RSS</a>
+  </nav>
+  <button id="help" class="tool" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)"><svg aria-hidden="true"><use href="#keys"/></svg></button>
+  <button id="browse" class="tool mobile" aria-controls="shelf" aria-expanded="false"><svg aria-hidden="true"><use href="#list"/></svg>Browse</button>
+</header>
+<div id="layout">
+  <aside id="shelf" aria-label="Browse selected voice memos">
+    <div class="filters">
+      <div class="section"><h2>Selected recordings</h2><button id="return" class="tool mobile" aria-label="Close recordings list"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+      <div class="field"><svg aria-hidden="true"><use href="#searchIcon"/></svg><input type="search" id="search" aria-label="Search by title, number, date or spoken words" placeholder="Search titles or transcripts" autocomplete="off" spellcheck="false"><kbd>/</kbd></div>
+      <div class="mobile credit">Voice Memos by Edgar de la Cruz · <a href="feed.xml">Audio RSS</a> · <a href="feed-video.xml">Video RSS</a></div>
+      <div class="narrow">
+        <select id="year" aria-label="Filter by year"><option value="">All years</option></select>
+        <div class="ends"><button id="first" type="button">Oldest</button><span>·</span><button id="last" type="button">Newest</button></div>
+      </div>
+      <div class="counter"><span id="count" role="status">Opening library…</span><button id="loc" title="Show selected memo in list"><svg aria-hidden="true"><use href="#locate"/></svg>Selected</button></div>
+    </div>
+    <nav id="rows" tabindex="0" aria-label="Memos in chronological order"></nav>
+    <div id="empty" hidden>No matching memos. <button id="reset">Clear filters</button></div>
+  </aside>
+  <main>
+    <div id="intro" role="status">Opening the player…<noscript> Enable JavaScript to use the player or <a href="feed.xml">open the RSS feed</a>.</noscript></div>
+    <div id="player" hidden>
+      <section id="card" aria-labelledby="title">
+        <svg id="grooves" viewBox="0 0 306 212" aria-hidden="true"></svg>
+        <div class="byline"><span id="number"></span><time id="date"></time></div>
+        <h2 id="title" aria-live="polite"></h2>
+        <div class="controls">
+          <button class="step" id="prev" aria-label="Previous playable memo" title="Previous playable memo ([)"><svg aria-hidden="true"><use href="#back"/></svg></button>
+          <audio id="audio" controls preload="metadata" aria-label="Current recording"></audio>
+          <p id="unavailable" hidden>Audio unavailable</p>
+          <button class="step" id="next" aria-label="Next playable memo" title="Next playable memo (])"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+        </div>
+        <div class="tools">
+          <label title="Continue to the next selected recording in chronological order"><input id="auto" type="checkbox" checked>Play in order</label>
+          <a id="source" target="_blank" rel="noopener" title="Download the published audio"><svg aria-hidden="true"><use href="#mark"/></svg>Audio</a>
+          <a id="spotify" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+          <a id="youtube" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        </div>
+        <div id="audioError" role="status" hidden></div>
+      </section>
+      <div id="transHead">
+        <div class="section"><h2 id="transTitle">Transcript</h2><label id="followLabel" title="Keep the current line in view during playback"><input id="follow" type="checkbox" checked>Follow audio</label></div>
+        <div class="note" id="hint">Automatic transcripts can contain errors. Check the audio for exact wording.</div>
+        <div id="status" hidden></div>
+      </div>
+      <article tabindex="0" id="transcript" aria-label="Memo transcript"></article>
+    </div>
+  </main>
+</div>
+<dialog id="shortcuts" aria-labelledby="keyTitle">
+  <div class="section"><h2 id="keyTitle">Keyboard shortcuts</h2><button class="tool" id="dismiss" aria-label="Dismiss"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+  <dl>
+    <dt>Find a memo</dt><dd><kbd>/</kbd></dd>
+    <dt>Play or pause</dt><dd><kbd>Space</kbd></dd>
+    <dt>Back or forward 10 seconds</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd>
+    <dt>Previous or next playable memo</dt><dd><kbd>[</kbd> <kbd>]</kbd></dd>
+    <dt>Show shortcuts</dt><dd><kbd>?</kbd></dd>
+  </dl>
+  <p>Search for a phrase, a date like 2016-10-19, or a memo number like #38. Choose a timestamp to hear that passage.</p>
+  <p>Playback follows this selection from oldest to newest. Filters only change the list. Dates reflect the original recording day in Detroit.</p>
+  <p>Memo numbers follow the original collection, so there are gaps between some numbers.</p>
+</dialog>
+</body>
+</html>
