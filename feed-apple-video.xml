@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 13:50:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:01:04 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,79 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Home 43 — Voice Memo 271</title>
+      <itunes:title>Home 43</itunes:title>
+      <description>Tímida, tímida, tímida,
+para no romper
+cual gasa íntima
+o cual paz frágil.
+Agachar amnesia,
+húmeda, enfadada,
+miedo, mar cubierto,
+aletas en cadencia,
+coplas genéticas
+de párpado banal,
+blancor del surco,
+alameda en primor,
+eclosión gimnástico,
+bóveda,
+ir de flor a flor,
+merma todo júbilo,
+pulsada al alma
+dar el vino,
+amargar, gratuita,
+fracturada aspa,
+sin cierre,
+topa todo,
+y hiere toda dada,
+hechiza de fin a marfil,
+en fin de retor santo.
+La razón atestigua,
+es el perdón
+adelantado intempestivo.
+
+Voice memo, July 17, 2019.</description>
+      <itunes:summary>Tímida, tímida, tímida,
+para no romper
+cual gasa íntima
+o cual paz frágil.
+Agachar amnesia,
+húmeda, enfadada,
+miedo, mar cubierto,
+aletas en cadencia,
+coplas genéticas
+de párpado banal,
+blancor del surco,
+alameda en primor,
+eclosión gimnástico,
+bóveda,
+ir de flor a flor,
+merma todo júbilo,
+pulsada al alma
+dar el vino,
+amargar, gratuita,
+fracturada aspa,
+sin cierre,
+topa todo,
+y hiere toda dada,
+hechiza de fin a marfil,
+en fin de retor santo.
+La razón atestigua,
+es el perdón
+adelantado intempestivo.
+
+Voice memo, July 17, 2019.</itunes:summary>
+      <pubDate>Wed, 17 Jul 2019 15:43:23 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm271.mp4" length="30390330" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm271</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>160</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>67</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Home 42 — Voice Memo 269</title>
       <itunes:title>Home 42</itunes:title>
