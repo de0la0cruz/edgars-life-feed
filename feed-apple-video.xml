@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 20:41:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:10:44 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,73 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Nota de voz 343 — 18 de febrero de 2020</title>
+      <itunes:title>Nota de voz 343 — 18 de febrero de 2020</itunes:title>
+      <description>Lucerna de retraso,
+lucerna de retraso,
+lucerna de retraso,
+y yo de mal hambre.
+
+Ahí tanta cobarde,
+la luz afuera.
+Y yo toco a tu casa nuda,
+y nuda mano toca,
+y ella casi nada.
+
+Praderas me urgen sanar,
+mi muerta mirada dada al suelo.
+
+Y ella toda sol y de alma nace.
+Ella, opulencia corta,
+pesa en postura,
+una suerte de paz,
+una angélica axila,
+buena perdida,
+luz lejana,
+derramada.
+
+Último puente a cuáles olores
+se vierten como vida a la noche fin.
+
+Nota de voz, 18 de febrero de 2020.</description>
+      <itunes:summary>Lucerna de retraso,
+lucerna de retraso,
+lucerna de retraso,
+y yo de mal hambre.
+
+Ahí tanta cobarde,
+la luz afuera.
+Y yo toco a tu casa nuda,
+y nuda mano toca,
+y ella casi nada.
+
+Praderas me urgen sanar,
+mi muerta mirada dada al suelo.
+
+Y ella toda sol y de alma nace.
+Ella, opulencia corta,
+pesa en postura,
+una suerte de paz,
+una angélica axila,
+buena perdida,
+luz lejana,
+derramada.
+
+Último puente a cuáles olores
+se vierten como vida a la noche fin.
+
+Nota de voz, 18 de febrero de 2020.</itunes:summary>
+      <pubDate>Tue, 18 Feb 2020 12:39:30 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm343.mp4" length="40405378" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm343</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>171</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>91</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Nota de voz 342 — 17 de febrero de 2020</title>
       <itunes:title>Nota de voz 342 — 17 de febrero de 2020</itunes:title>
