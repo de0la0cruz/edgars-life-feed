@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 16:28:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:21:31 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,45 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Nota vocale 369 — Giacomo Leopardi, Zibaldone</title>
+      <itunes:title>Nota vocale 369 — Giacomo Leopardi, Zibaldone</itunes:title>
+      <description>Se la morte e il sonno siano un punto o uno spazio,
+
+non si ricerca riguardo a quei momenti nei quali l'uomo conserva ancora una cognizione di sé, che va scemando a poco a poco, giacché questo non si dubita che non sia un spazio progressivo,
+
+ma riguardo al tempo non sensibile, né conoscibile, né ricordabile,
+
+il quale pare che debba essere istantaneo,
+
+giacché il passaggio dal conoscere al non conoscere, dall'essere al non essere, dalla cosa quantunque menoma al nulla, non ammette gradazione, ma si fa necessariamente per salto, e istantaneamente.
+
+21 octubre 1820.
+
+Nota vocale, 29 aprile 2020.</description>
+      <itunes:summary>Se la morte e il sonno siano un punto o uno spazio,
+
+non si ricerca riguardo a quei momenti nei quali l'uomo conserva ancora una cognizione di sé, che va scemando a poco a poco, giacché questo non si dubita che non sia un spazio progressivo,
+
+ma riguardo al tempo non sensibile, né conoscibile, né ricordabile,
+
+il quale pare che debba essere istantaneo,
+
+giacché il passaggio dal conoscere al non conoscere, dall'essere al non essere, dalla cosa quantunque menoma al nulla, non ammette gradazione, ma si fa necessariamente per salto, e istantaneamente.
+
+21 octubre 1820.
+
+Nota vocale, 29 aprile 2020.</itunes:summary>
+      <pubDate>Wed, 29 Apr 2020 05:41:16 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm369.mp4" length="41450803" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm369</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>174</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>100</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 354 — March 5, 2020</title>
       <itunes:title>Voice Memo 354 — March 5, 2020</itunes:title>
