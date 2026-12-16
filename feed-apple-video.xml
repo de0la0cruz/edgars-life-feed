@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 20:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:18:16 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,35 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 579 — July 12, 2022</title>
+      <itunes:title>Voice Memo 579 — July 12, 2022</itunes:title>
+      <description>So, NFTs introduced
+the identical
+into
+the digital world.
+And by identical is meant
+the individual par excellence.
+
+Voice memo, July 12, 2022.</description>
+      <itunes:summary>So, NFTs introduced
+the identical
+into
+the digital world.
+And by identical is meant
+the individual par excellence.
+
+Voice memo, July 12, 2022.</itunes:summary>
+      <pubDate>Wed, 13 Jul 2022 02:15:12 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm579.mp4" length="6142343" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm579</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>187</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 522 — June 6, 2021</title>
       <itunes:title>Voice Memo 522 — June 6, 2021</itunes:title>
