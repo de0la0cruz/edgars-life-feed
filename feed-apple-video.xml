@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 22:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:23:39 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,83 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 581 — July 14, 2022</title>
+      <itunes:title>Voice Memo 581 — July 14, 2022</itunes:title>
+      <description>What if this
+human experience,
+this existence,
+this being at all,
+were just the happiest
+accident
+that ever happened?
+In other words,
+by some crazy occurrence of fate,
+it just so happened that
+matter and energy were released
+and in their chaotic
+burst outward
+into existence.
+It just so happened
+that the energy and the force
+of everything spinning about
+resulted ultimately
+in what we consider life,
+for the first time conscious
+of what has actually happened to itself.
+All the universe centers
+on our consciousness
+if
+we are the only intelligent beings
+in the world,
+in the universe.
+And we should
+think that we are
+until proven wrong.
+
+Voice memo, July 14, 2022.</description>
+      <itunes:summary>What if this
+human experience,
+this existence,
+this being at all,
+were just the happiest
+accident
+that ever happened?
+In other words,
+by some crazy occurrence of fate,
+it just so happened that
+matter and energy were released
+and in their chaotic
+burst outward
+into existence.
+It just so happened
+that the energy and the force
+of everything spinning about
+resulted ultimately
+in what we consider life,
+for the first time conscious
+of what has actually happened to itself.
+All the universe centers
+on our consciousness
+if
+we are the only intelligent beings
+in the world,
+in the universe.
+And we should
+think that we are
+until proven wrong.
+
+Voice memo, July 14, 2022.</itunes:summary>
+      <pubDate>Fri, 15 Jul 2022 02:52:50 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm581.mp4" length="25269836" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm581</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>188</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>78</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 579 — July 12, 2022</title>
       <itunes:title>Voice Memo 579 — July 12, 2022</itunes:title>
