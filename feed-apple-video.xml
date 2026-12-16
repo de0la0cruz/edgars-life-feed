@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 19:07:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:41:44 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -1216,6 +1216,27 @@ Voice memo, June 1, 2019.</itunes:summary>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
     <item>
+      <title>Voice Memo 213 — March 11, 2019</title>
+      <itunes:title>Voice Memo 213 — March 11, 2019</itunes:title>
+      <description>Francis Bacon, full face and in profile.
+I have my AirPods on.
+
+Voice memo, March 11, 2019.</description>
+      <itunes:summary>Francis Bacon, full face and in profile.
+I have my AirPods on.
+
+Voice memo, March 11, 2019.</itunes:summary>
+      <pubDate>Mon, 11 Mar 2019 22:13:17 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm213.mp4" length="2735363" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm213</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>178</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>9</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
       <title>Voice Memo 201 — February 10, 2019</title>
       <itunes:title>Voice Memo 201 — February 10, 2019</itunes:title>
       <description>Nietzsche by Martin Heidegger,
@@ -1347,6 +1368,39 @@ Voice memo, February 10, 2019.</itunes:summary>
       <itunes:episode>161</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>127</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 197 — January 18, 2019</title>
+      <itunes:title>Voice Memo 197 — January 18, 2019</itunes:title>
+      <description>La tierna.
+La tierna se divorció del hace nada,
+méprisable charlatán de nunca amor,
+aventijándose de mis frutos frágiles,
+el no sé qué, hijo de tú sabes quién.
+No me sofoca hasta ahora la…
+[palabras en francés poco claras]
+Fou, larmes froides.
+
+Voice memo, January 18, 2019.</description>
+      <itunes:summary>La tierna.
+La tierna se divorció del hace nada,
+méprisable charlatán de nunca amor,
+aventijándose de mis frutos frágiles,
+el no sé qué, hijo de tú sabes quién.
+No me sofoca hasta ahora la…
+[palabras en francés poco claras]
+Fou, larmes froides.
+
+Voice memo, January 18, 2019.</itunes:summary>
+      <pubDate>Fri, 18 Jan 2019 17:16:51 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm197.mp4" length="11058807" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm197</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>177</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>34</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
