@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 15:21:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:28:35 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,53 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 354 — March 5, 2020</title>
+      <itunes:title>Voice Memo 354 — March 5, 2020</itunes:title>
+      <description>Listening to Sonic Youth, the amount of dissonance is incredible, and… really just at that point, realizing that there are moments when out of that noise, there are single notes that are pure notes, a true whatever note.
+
+And it sounds alerting, alarming, and it sort of comes out of nowhere, and it sticks out.
+
+And then I wondered about, almost like a notification on a phone, and then I wondered about phone notifications and how their designers use… produce… true notes.
+
+They are looking for the beautiful note that will sort of like stand out because of its clarity, because of its consonance and everything like that.
+
+And what they don’t realize, what the effect that that has is that it stands out because the rest is noise.
+
+For the most part we live in a world of noise. It’s not structured order. It’s not a musical. It is really, you know, basic noise.
+
+However, when something so well designed and crafted and true is presented or inserted into everyday life, then… it makes us realize how much of everyday life is truly just…
+
+Noise.
+
+Voice memo, March 5, 2020.</description>
+      <itunes:summary>Listening to Sonic Youth, the amount of dissonance is incredible, and… really just at that point, realizing that there are moments when out of that noise, there are single notes that are pure notes, a true whatever note.
+
+And it sounds alerting, alarming, and it sort of comes out of nowhere, and it sticks out.
+
+And then I wondered about, almost like a notification on a phone, and then I wondered about phone notifications and how their designers use… produce… true notes.
+
+They are looking for the beautiful note that will sort of like stand out because of its clarity, because of its consonance and everything like that.
+
+And what they don’t realize, what the effect that that has is that it stands out because the rest is noise.
+
+For the most part we live in a world of noise. It’s not structured order. It’s not a musical. It is really, you know, basic noise.
+
+However, when something so well designed and crafted and true is presented or inserted into everyday life, then… it makes us realize how much of everyday life is truly just…
+
+Noise.
+
+Voice memo, March 5, 2020.</itunes:summary>
+      <pubDate>Thu, 05 Mar 2020 21:47:50 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm354.mp4" length="42036682" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm354</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>173</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>114</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 344 — February 19, 2020</title>
       <itunes:title>Voice Memo 344 — February 19, 2020</itunes:title>
