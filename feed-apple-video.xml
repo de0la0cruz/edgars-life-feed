@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 09:41:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:35:21 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,39 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1193 — April 14, 2025</title>
+      <itunes:title>Voice Memo 1193 — April 14, 2025</itunes:title>
+      <description>All right, let's continue.
+So,
+we're in the midst of it.
+Excuse me.
+So, where are we at?
+Well…
+Maybe it would have been a good idea.
+Yeah, maybe it would have been a good idea.
+
+Voice memo, April 14, 2025.</description>
+      <itunes:summary>All right, let's continue.
+So,
+we're in the midst of it.
+Excuse me.
+So, where are we at?
+Well…
+Maybe it would have been a good idea.
+Yeah, maybe it would have been a good idea.
+
+Voice memo, April 14, 2025.</itunes:summary>
+      <pubDate>Tue, 15 Apr 2025 01:39:26 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1193.mp4" length="19529420" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1193</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>197</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 1155 — April 11, 2025</title>
       <itunes:title>Voice Memo 1155 — April 11, 2025</itunes:title>
