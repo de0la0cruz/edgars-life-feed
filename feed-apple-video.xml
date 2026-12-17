@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 13:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:37:39 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,105 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1482 — August 15, 2025</title>
+      <itunes:title>Voice Memo 1482 — August 15, 2025</itunes:title>
+      <description>I have a backlog of books.
+They are
+pure transcriptions.
+Plain text.
+Without any
+grammatical or formatting
+processing,
+no content generation,
+just punctuation
+and formatting
+for comprehension,
+rendering it
+a codex,
+a codis
+of unintelligible,
+potentially divine
+assemblage of language.
+Let's hope these
+make it through
+the formation process of
+bookality,
+and they be
+published soon.
+But for right now,
+know that we've got
+four days backlog.
+Today shall be another day,
+and perhaps this weekend
+with—
+perhaps the next week,
+who knows when, if ever,
+these will now then be
+the new, uncompiled,
+unformatted
+bundle of text
+to follow.
+The wave,
+the tidal wave of creation
+is unstoppable.
+Now I have no time
+to wait to format.
+
+Voice memo, August 15, 2025.</description>
+      <itunes:summary>I have a backlog of books.
+They are
+pure transcriptions.
+Plain text.
+Without any
+grammatical or formatting
+processing,
+no content generation,
+just punctuation
+and formatting
+for comprehension,
+rendering it
+a codex,
+a codis
+of unintelligible,
+potentially divine
+assemblage of language.
+Let's hope these
+make it through
+the formation process of
+bookality,
+and they be
+published soon.
+But for right now,
+know that we've got
+four days backlog.
+Today shall be another day,
+and perhaps this weekend
+with—
+perhaps the next week,
+who knows when, if ever,
+these will now then be
+the new, uncompiled,
+unformatted
+bundle of text
+to follow.
+The wave,
+the tidal wave of creation
+is unstoppable.
+Now I have no time
+to wait to format.
+
+Voice memo, August 15, 2025.</itunes:summary>
+      <pubDate>Sat, 16 Aug 2025 03:41:36 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1482.mp4" length="28480271" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1482</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>201</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>88</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 1473 — August 15, 2025</title>
       <itunes:title>Voice Memo 1473 — August 15, 2025</itunes:title>
