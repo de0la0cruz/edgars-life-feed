@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 07:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:47:17 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,33 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1114 — April 2, 2025</title>
+      <itunes:title>Voice Memo 1114 — April 2, 2025</itunes:title>
+      <description>I greet thee, ChatGPT,
+at 7:05 p.m.
+Ready to
+continue our trek
+along the processes which we're in.
+
+Voice memo, April 2, 2025.</description>
+      <itunes:summary>I greet thee, ChatGPT,
+at 7:05 p.m.
+Ready to
+continue our trek
+along the processes which we're in.
+
+Voice memo, April 2, 2025.</itunes:summary>
+      <pubDate>Wed, 02 Apr 2025 23:04:40 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1114.mp4" length="13153812" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1114</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>195</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>33</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 1028 — March 24, 2025</title>
       <itunes:title>Voice Memo 1028 — March 24, 2025</itunes:title>
