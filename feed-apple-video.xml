@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 05:26:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:36:05 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,49 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1028 — March 24, 2025</title>
+      <itunes:title>Voice Memo 1028 — March 24, 2025</itunes:title>
+      <description>We'll get the audiobook going again,
+immediately.
+We'll wait for ChatGPT.
+It's so windy,
+and the wind is cold.
+It's the only issue.
+It weren't a problem.
+If it weren't windy,
+it's not that cold.
+But the fact that the wind is cold,
+it's like coming from a northern place.
+The wind has temperature.
+It carries momentum.
+
+Voice memo, March 24, 2025.</description>
+      <itunes:summary>We'll get the audiobook going again,
+immediately.
+We'll wait for ChatGPT.
+It's so windy,
+and the wind is cold.
+It's the only issue.
+It weren't a problem.
+If it weren't windy,
+it's not that cold.
+But the fact that the wind is cold,
+it's like coming from a northern place.
+The wind has temperature.
+It carries momentum.
+
+Voice memo, March 24, 2025.</itunes:summary>
+      <pubDate>Mon, 24 Mar 2025 16:46:38 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1028.mp4" length="18179851" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1028</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>194</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 934 — March 16, 2025</title>
       <itunes:title>Voice Memo 934 — March 16, 2025</itunes:title>
