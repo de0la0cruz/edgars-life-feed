@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 12:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:44:58 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,55 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1473 — August 15, 2025</title>
+      <itunes:title>Voice Memo 1473 — August 15, 2025</itunes:title>
+      <description>So we've just prepared two
+exeges— exegesis
+of the relationship between
+Freude and Trauer in Hölderlin,
+re-examining the sort of
+causal relationship between the two,
+inquiring whether there's
+an intentional philosophical
+system being developed,
+or if it is a sort of coincidence,
+a poetic mind just,
+you know, using language freely.
+And we arrived at a very
+surpri— surprising conclusion,
+that there is quite a deep
+intentionality in Hölderlin.
+
+Voice memo, August 15, 2025.</description>
+      <itunes:summary>So we've just prepared two
+exeges— exegesis
+of the relationship between
+Freude and Trauer in Hölderlin,
+re-examining the sort of
+causal relationship between the two,
+inquiring whether there's
+an intentional philosophical
+system being developed,
+or if it is a sort of coincidence,
+a poetic mind just,
+you know, using language freely.
+And we arrived at a very
+surpri— surprising conclusion,
+that there is quite a deep
+intentionality in Hölderlin.
+
+Voice memo, August 15, 2025.</itunes:summary>
+      <pubDate>Fri, 15 Aug 2025 13:54:57 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1473.mp4" length="13687421" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1473</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>200</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 1285 — July 18, 2025</title>
       <itunes:title>Voice Memo 1285 — July 18, 2025</itunes:title>
