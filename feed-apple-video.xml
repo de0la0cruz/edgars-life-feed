@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 10:35:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:39:01 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,43 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 1254 — June 25, 2025</title>
+      <itunes:title>Voice Memo 1254 — June 25, 2025</itunes:title>
+      <description>Well, yeah, all I meant to say
+was “see attached,” actually.
+The book,
+I've added it
+now to this prompt,
+which you should probably read
+multi-pass, recursively, analytically, critically,
+with max rigor, max token, but
+who am I to say
+how it should be read?
+
+Voice memo, June 25, 2025.</description>
+      <itunes:summary>Well, yeah, all I meant to say
+was “see attached,” actually.
+The book,
+I've added it
+now to this prompt,
+which you should probably read
+multi-pass, recursively, analytically, critically,
+with max rigor, max token, but
+who am I to say
+how it should be read?
+
+Voice memo, June 25, 2025.</itunes:summary>
+      <pubDate>Wed, 25 Jun 2025 23:55:30 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1254.mp4" length="6753136" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1254</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>198</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>18</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Voice Memo 1193 — April 14, 2025</title>
       <itunes:title>Voice Memo 1193 — April 14, 2025</itunes:title>
