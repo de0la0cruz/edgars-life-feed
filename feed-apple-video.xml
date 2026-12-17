@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 03:26:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:28:16 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -29,6 +29,43 @@
     </image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>true</itunes:explicit>
+    <item>
+      <title>Voice Memo 810 — January 11, 2025</title>
+      <itunes:title>Voice Memo 810 — January 11, 2025</itunes:title>
+      <description>Hey, this is part of a series
+from a book I’m writing,
+or actually a series of books.
+I’m publishing about two books a month,
+that’s a goal.
+Real-time voice conversations with AI
+transcribed and shared,
+just raw thoughts on life
+as I try to cope, reflect, and connect.
+Stick around.
+
+Voice memo, January 11, 2025.</description>
+      <itunes:summary>Hey, this is part of a series
+from a book I’m writing,
+or actually a series of books.
+I’m publishing about two books a month,
+that’s a goal.
+Real-time voice conversations with AI
+transcribed and shared,
+just raw thoughts on life
+as I try to cope, reflect, and connect.
+Stick around.
+
+Voice memo, January 11, 2025.</itunes:summary>
+      <pubDate>Sun, 12 Jan 2025 04:34:27 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm810.mp4" length="5052167" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm810</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>192</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>15</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
     <item>
       <title>Chasing the νοῦς — Voice Memo 800</title>
       <itunes:title>Chasing the νοῦς</itunes:title>
