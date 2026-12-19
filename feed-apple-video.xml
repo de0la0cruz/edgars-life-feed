@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 22:40:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:48:20 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -2390,6 +2390,25 @@ Voice memo, June 18, 2019.</itunes:summary>
       <itunes:episode>156</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>188</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 260 — June 17, 2019</title>
+      <itunes:title>Voice Memo 260 — June 17, 2019</itunes:title>
+      <description>Who will satisfy my need to be angry? Who will satisfy my need to be angry? Where shall my will break itself upon? What object can engage my anger? There are no thing. There is nothing more obscene than the obduration of the soul in time. In other words, the metaphysicians who make of the soul a thing of speculation, who don't hesitate to burst upon the scene, the unrighteous one, the unrighteous scene, to gift posterity with a burden of having to resolve the question of what it is exactly that they are talking about, there being no physical reality to encounter it. Are we the illuminated ones who can see more than reality? Or are they blind who cannot? They must be both. We illuminated eyes physically, reality not supernaturally, but just naturally. They being naturally defective. Unfortunately for English speakers, there was a poet, one, one, one, one, whose influence was so strong, it has to do with timing, that nobody else can escape it. Except by madness.
+
+Voice memo, June 17, 2019.</description>
+      <itunes:summary>Who will satisfy my need to be angry? Who will satisfy my need to be angry? Where shall my will break itself upon? What object can engage my anger? There are no thing. There is nothing more obscene than the obduration of the soul in time. In other words, the metaphysicians who make of the soul a thing of speculation, who don't hesitate to burst upon the scene, the unrighteous one, the unrighteous scene, to gift posterity with a burden of having to resolve the question of what it is exactly that they are talking about, there being no physical reality to encounter it. Are we the illuminated ones who can see more than reality? Or are they blind who cannot? They must be both. We illuminated eyes physically, reality not supernaturally, but just naturally. They being naturally defective. Unfortunately for English speakers, there was a poet, one, one, one, one, whose influence was so strong, it has to do with timing, that nobody else can escape it. Except by madness.
+
+Voice memo, June 17, 2019.</itunes:summary>
+      <pubDate>Mon, 17 Jun 2019 23:50:05 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm260.mp4" length="42135968" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm260</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>240</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>130</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
