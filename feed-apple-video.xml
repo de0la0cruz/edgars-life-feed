@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 15:54:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:50:51 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -10067,6 +10067,37 @@ Voice memo, January 15, 2021.</itunes:summary>
       <itunes:episode>176</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 453 — December 29, 2020</title>
+      <itunes:title>Voice Memo 453 — December 29, 2020</itunes:title>
+      <description>Politics is always on a grand scale.
+It is a series of small actions
+that are on a grand scale.
+It is a series of long actions
+that—whose effect is ultimately on a grand scale.
+Whose effect is always ultimately on a grand scale.
+On a grand scale.
+
+Voice memo, December 29, 2020.</description>
+      <itunes:summary>Politics is always on a grand scale.
+It is a series of small actions
+that are on a grand scale.
+It is a series of long actions
+that—whose effect is ultimately on a grand scale.
+Whose effect is always ultimately on a grand scale.
+On a grand scale.
+
+Voice memo, December 29, 2020.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2020 21:00:57 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm453.mp4" length="3393453" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm453</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>303</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>27</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
