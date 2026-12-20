@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 19:57:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:01:04 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -10212,6 +10212,73 @@ Voice memo, December 7, 2024.</itunes:summary>
       <itunes:episode>190</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>127</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 779 — December 7, 2024</title>
+      <itunes:title>Voice Memo 779 — December 7, 2024</itunes:title>
+      <description>Madonna.
+Her arms rested on the marble surface,
+bent at the elbow, her hands flat on her face.
+All I could see was a triangle of her form,
+and the river of tears she would soon shed.
+I, the rectangle, four-sided beast,
+the same from all sides,
+and I obscure her as an apple does the orange,
+as someone with more sides does another.
+The distance between us is a myth.
+Myth is timeless and spaceless,
+and you are all human weakness,
+and I all temptation.
+And were this moon to speak to the sun,
+would it but admire its brightness?
+Would it cover in the presence of a river of light that
+flows through me like water,
+the same water that you will cry,
+that you have in abundance,
+and that reaches me like the waves of the shore,
+caressing my frame, then retreating as if a crime has been
+committed?
+And with every clear hand you lay on my dissolved surface,
+I melt away.
+She, the empty statue, the faceless Madonna.
+
+Voice memo, December 7, 2024.</description>
+      <itunes:summary>Madonna.
+Her arms rested on the marble surface,
+bent at the elbow, her hands flat on her face.
+All I could see was a triangle of her form,
+and the river of tears she would soon shed.
+I, the rectangle, four-sided beast,
+the same from all sides,
+and I obscure her as an apple does the orange,
+as someone with more sides does another.
+The distance between us is a myth.
+Myth is timeless and spaceless,
+and you are all human weakness,
+and I all temptation.
+And were this moon to speak to the sun,
+would it but admire its brightness?
+Would it cover in the presence of a river of light that
+flows through me like water,
+the same water that you will cry,
+that you have in abundance,
+and that reaches me like the waves of the shore,
+caressing my frame, then retreating as if a crime has been
+committed?
+And with every clear hand you lay on my dissolved surface,
+I melt away.
+She, the empty statue, the faceless Madonna.
+
+Voice memo, December 7, 2024.</itunes:summary>
+      <pubDate>Sat, 07 Dec 2024 12:17:35 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm779.mp4" length="12749835" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm779</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>312</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>91</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
