@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 19:47:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:51:50 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9809,6 +9809,89 @@ Voice memo, December 9, 2024.</itunes:summary>
       <itunes:episode>309</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>179</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 783 — December 9, 2024</title>
+      <itunes:title>Voice Memo 783 — December 9, 2024</itunes:title>
+      <description>The Note.
+“All good is but a latent potency till evoked by love,
+and therefore without love it perishes.”
+Vita Nuova, 345, note on canzone uno.
+I suppose it is, if on talking
+of latent potency for love,
+better is the capacity for it to perish.
+That if not, perhaps, that if not evoked,
+more has less human power,
+perhaps.
+Love equals alive.
+Love equals power.
+What kind of power?
+Power of beauty, order and harmony,
+knowledge of place, of oneself.
+Wild beauty versus art.
+Both gods, one
+attributed solely to him, the other attributed to man
+as an instrument of an art force.
+Yet, but the—yet, but
+have different ends.
+Art has the end of beauty.
+And nature, does it also have an end?
+Not sustenance, like a flower,
+or can we say yes?
+Each a component, individual of a whole,
+whose essence, life, and end is nothing.
+End is to exist.
+Why exist?
+6/14/20—2013,
+Doral, Spain.
+We stopped to shout at
+art abruptly.
+
+Voice memo, December 9, 2024.</description>
+      <itunes:summary>The Note.
+“All good is but a latent potency till evoked by love,
+and therefore without love it perishes.”
+Vita Nuova, 345, note on canzone uno.
+I suppose it is, if on talking
+of latent potency for love,
+better is the capacity for it to perish.
+That if not, perhaps, that if not evoked,
+more has less human power,
+perhaps.
+Love equals alive.
+Love equals power.
+What kind of power?
+Power of beauty, order and harmony,
+knowledge of place, of oneself.
+Wild beauty versus art.
+Both gods, one
+attributed solely to him, the other attributed to man
+as an instrument of an art force.
+Yet, but the—yet, but
+have different ends.
+Art has the end of beauty.
+And nature, does it also have an end?
+Not sustenance, like a flower,
+or can we say yes?
+Each a component, individual of a whole,
+whose essence, life, and end is nothing.
+End is to exist.
+Why exist?
+6/14/20—2013,
+Doral, Spain.
+We stopped to shout at
+art abruptly.
+
+Voice memo, December 9, 2024.</itunes:summary>
+      <pubDate>Mon, 09 Dec 2024 21:20:24 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm783.mp4" length="16678593" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm783</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>310</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>120</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
