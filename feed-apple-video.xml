@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 19:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:33:56 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -15737,6 +15737,51 @@ Voice memo, December 2, 2018.</itunes:summary>
       <itunes:episode>218</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>100</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 186 — Edgar de la Cruz, Kind Time</title>
+      <itunes:title>Voice Memo 186 — Edgar de la Cruz, Kind Time</itunes:title>
+      <description>I was kind, took time,
+said the hi-s and the byes,
+met you at the Dark Roast
+for macrons,
+convos where you said to me,
+I… I…
+And at leaving shook hands,
+curled smile,
+late to bed again — traffic.
+I kind
+Time
+and said
+hi hi
+bye.
+
+Edgar de la Cruz, “Kind Time”. Voice memo, November 30, 2018.</description>
+      <itunes:summary>I was kind, took time,
+said the hi-s and the byes,
+met you at the Dark Roast
+for macrons,
+convos where you said to me,
+I… I…
+And at leaving shook hands,
+curled smile,
+late to bed again — traffic.
+I kind
+Time
+and said
+hi hi
+bye.
+
+Edgar de la Cruz, “Kind Time”. Voice memo, November 30, 2018.</itunes:summary>
+      <pubDate>Fri, 30 Nov 2018 21:15:03 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm186.mp4" length="7150035" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm186</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>307</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>45</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
