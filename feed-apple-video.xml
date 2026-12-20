@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 15:49:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:54:56 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -10217,6 +10217,65 @@ Nota vocale, 29 aprile 2020.</itunes:summary>
       <itunes:episode>174</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>100</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Nota de voz 359 — Edgar de la Cruz, Banco de amor</title>
+      <itunes:title>Nota de voz 359 — Edgar de la Cruz, Banco de amor</itunes:title>
+      <description>Banco de amor.
+Cargo por la vía.
+Soledad al cielo.
+Algo de dolor.
+Hoy supero.
+Hoy supera.
+Me sostengo.
+Hambre y ardor.
+Fresco de mañana,
+a pesar mi viña.
+Tanta luz da la paz.
+Mito del blanco siglo.
+Se levantan sin peso, sin aire.
+Las resbalosas,
+las dadas a lo impasible.
+Amarga presura,
+lúgubre y moderna.
+Ansia, lluvia,
+sin moda, sin progreso,
+sin verdaderas luces.
+Bueno, o lo que sea.
+
+Nota de voz, 13 de marzo de 2020. Edgar de la Cruz, Banco de amor.</description>
+      <itunes:summary>Banco de amor.
+Cargo por la vía.
+Soledad al cielo.
+Algo de dolor.
+Hoy supero.
+Hoy supera.
+Me sostengo.
+Hambre y ardor.
+Fresco de mañana,
+a pesar mi viña.
+Tanta luz da la paz.
+Mito del blanco siglo.
+Se levantan sin peso, sin aire.
+Las resbalosas,
+las dadas a lo impasible.
+Amarga presura,
+lúgubre y moderna.
+Ansia, lluvia,
+sin moda, sin progreso,
+sin verdaderas luces.
+Bueno, o lo que sea.
+
+Nota de voz, 13 de marzo de 2020. Edgar de la Cruz, Banco de amor.</itunes:summary>
+      <pubDate>Fri, 13 Mar 2020 20:39:16 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm359.mp4" length="11945527" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm359</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>302</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>87</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
