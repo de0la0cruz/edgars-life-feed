@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 14:47:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:49:34 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -11846,6 +11846,61 @@ Voice memo, May 23, 2019.</itunes:summary>
       <itunes:episode>233</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>364</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Mémo vocal 244 — Gérard de Nerval, El Desdichado</title>
+      <itunes:title>Mémo vocal 244 — Gérard de Nerval, El Desdichado</itunes:title>
+      <description>Gérard de Nerval n’était pas fou.
+El Desdichado.
+Je suis le ténébreux, le veuf, l’inconsolé,
+le prince d’Aquitaine à la tour abolie.
+Ma seule étoile est morte,
+et mon luth constellé
+porte le soleil noir de la mélancolie.
+Dans la nuit du tombeau, toi qui m’as consolé,
+rends-moi le Pausilippe et la mer d’Italie,
+la fleur qui plaisait tant à mon cœur désolé,
+et la treille où le pampre à la rose s’allie.
+Suis-je, suis-je Amour ou Phébus ?
+Lusignan ou Biron ?
+Mon front est rouge encor du baiser de la reine.
+J’ai rêvé dans la grotte où la… nage la sirène.
+Et j’ai, j’ai deux fois vainqueur
+traversé l’Achéron,
+modulant tour à tour sur la lyre d’Orphée
+les soupirs de la sainte et les cris de la fée.
+
+Mémo vocal du 22 mai 2019. Gérard de Nerval, El Desdichado. Les Chimères, 1854.</description>
+      <itunes:summary>Gérard de Nerval n’était pas fou.
+El Desdichado.
+Je suis le ténébreux, le veuf, l’inconsolé,
+le prince d’Aquitaine à la tour abolie.
+Ma seule étoile est morte,
+et mon luth constellé
+porte le soleil noir de la mélancolie.
+Dans la nuit du tombeau, toi qui m’as consolé,
+rends-moi le Pausilippe et la mer d’Italie,
+la fleur qui plaisait tant à mon cœur désolé,
+et la treille où le pampre à la rose s’allie.
+Suis-je, suis-je Amour ou Phébus ?
+Lusignan ou Biron ?
+Mon front est rouge encor du baiser de la reine.
+J’ai rêvé dans la grotte où la… nage la sirène.
+Et j’ai, j’ai deux fois vainqueur
+traversé l’Achéron,
+modulant tour à tour sur la lyre d’Orphée
+les soupirs de la sainte et les cris de la fée.
+
+Mémo vocal du 22 mai 2019. Gérard de Nerval, El Desdichado. Les Chimères, 1854.</itunes:summary>
+      <pubDate>Wed, 22 May 2019 23:14:27 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm244.mp4" length="15464832" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm244</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>295</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>108</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
