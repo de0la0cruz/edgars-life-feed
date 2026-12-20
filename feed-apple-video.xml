@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 14:08:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:13:05 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -303,6 +303,144 @@ Voice memo, January 29, 2026.</itunes:summary>
       <itunes:episode>281</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>34</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 2173 — November 25, 2025</title>
+      <itunes:title>Voice Memo 2173 — November 25, 2025</itunes:title>
+      <description>I'm about to arrive at AutoZone.
+What was I doing again?
+Oh yeah, I was pasting.
+No, I was not pasting.
+I guess I'll have to paste it to a note.
+Let's try it one last time.
+I'm stubborn enough to do that.
+So, no, it won't
+work. So, well, we're condemned to the note.
+Actually, I'm going to do text messages faster.
+Yes, I text myself.
+I have two phones after all.
+So, bear with.
+Oh, deliver quietly.
+Thank you.
+Bear with me, as I am in sleep mode.
+No, I just keep delivering quietly.
+[Unclear.] There
+we go.
+See how easy that was?
+We got it in two seconds.
+Didn't even need the internet.
+We could just abuse the Verizon wireless infrastructure.
+Boom. Oh, shit.
+I have to get that off my feed.
+
+Voice memo, November 25, 2025.</description>
+      <itunes:summary>I'm about to arrive at AutoZone.
+What was I doing again?
+Oh yeah, I was pasting.
+No, I was not pasting.
+I guess I'll have to paste it to a note.
+Let's try it one last time.
+I'm stubborn enough to do that.
+So, no, it won't
+work. So, well, we're condemned to the note.
+Actually, I'm going to do text messages faster.
+Yes, I text myself.
+I have two phones after all.
+So, bear with.
+Oh, deliver quietly.
+Thank you.
+Bear with me, as I am in sleep mode.
+No, I just keep delivering quietly.
+[Unclear.] There
+we go.
+See how easy that was?
+We got it in two seconds.
+Didn't even need the internet.
+We could just abuse the Verizon wireless infrastructure.
+Boom. Oh, shit.
+I have to get that off my feed.
+
+Voice memo, November 25, 2025.</itunes:summary>
+      <pubDate>Wed, 26 Nov 2025 01:11:05 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm2173.mp4" length="10632398" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm2173</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>291</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>76</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1976 — September 30, 2025</title>
+      <itunes:title>Voice Memo 1976 — September 30, 2025</itunes:title>
+      <description>Almost a new category for how music is used in Richard
+II, as he's speaking of it in the Tower.
+Because it has both metaphysical implications,
+you know, societal accompaniment
+in isolation.
+It is liberation.
+It is his escape to the outside by means of sound.
+The sound that enters is the angel
+that enters Peter's prison in the Bible to free
+him to his escape.
+And Peter leaves following the angel.
+Richard is obstructed in his
+exit, his residence
+with the sublime musicality that's there to accompany
+him and save him from that moment of torture
+by being off beat.
+In other words, what enters,
+uh, Richard cave is
+reality. It is his dethronement.
+It's the dethronement of music.
+Music dethroned enters his cave.
+His accompaniment is resonance of himself.
+It's a mirror.
+The shattered mirror that he dropped before Bolingbroke
+as he gave the crown.
+If you don't read Richard II like this,
+I don't know what you read.
+
+Voice memo, September 30, 2025.</description>
+      <itunes:summary>Almost a new category for how music is used in Richard
+II, as he's speaking of it in the Tower.
+Because it has both metaphysical implications,
+you know, societal accompaniment
+in isolation.
+It is liberation.
+It is his escape to the outside by means of sound.
+The sound that enters is the angel
+that enters Peter's prison in the Bible to free
+him to his escape.
+And Peter leaves following the angel.
+Richard is obstructed in his
+exit, his residence
+with the sublime musicality that's there to accompany
+him and save him from that moment of torture
+by being off beat.
+In other words, what enters,
+uh, Richard cave is
+reality. It is his dethronement.
+It's the dethronement of music.
+Music dethroned enters his cave.
+His accompaniment is resonance of himself.
+It's a mirror.
+The shattered mirror that he dropped before Bolingbroke
+as he gave the crown.
+If you don't read Richard II like this,
+I don't know what you read.
+
+Voice memo, September 30, 2025.</itunes:summary>
+      <pubDate>Tue, 30 Sep 2025 23:57:02 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1976.mp4" length="14163321" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1976</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>290</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>91</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
@@ -15906,6 +16044,127 @@ Voice memo, October 4, 2018.</itunes:summary>
       <itunes:episode>182</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>211</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 164 — October 2, 2018</title>
+      <itunes:title>Voice Memo 164 — October 2, 2018</itunes:title>
+      <description>It says, “For the Love of Sugar.”
+Indeed, I am
+not there.
+“No cataplasm so rare,
+collected from all simples that have virtue
+under the moon, can save the thing
+from death.” The distillation,
+a vial of essence whose powers restorative
+can make the dim shadow,
+Life, undesperate seem to them
+that trudge, toil for fare so brittle
+that wan and weak bare children's arms,
+more like Death's, outstretch ever
+to be warm.
+And half-deluded visions,
+not e'en memories of beauties,
+their daughters are,
+that not voluptuous or prodigal,
+nay, no buxom golden braid claims
+upon any heart aught.
+Since shriveled, dry besotted
+wenches, thirst in man can
+appease not.
+Here laughter breaks in delight,
+lightning-like and thunderous,
+this unctuous delectation of all
+that's good, even as if from granite worthiest
+water congealed into diamonds.
+Dispensing with everything,
+may Hades indeed here reign
+if but the pure
+secretion of man's utmost Hope would
+in images, sounds and sense far
+to him present just one second.
+And be succored thereon.
+And secure even then relief
+from savage fate.
+For so much the Deity pours,
+it seems, on him hate upon
+hate in his inglorious state.
+But now the cankerous
+shell displaced, shaken off by the solution
+to the reviled, by this vial's contents,
+which produce these visions of condensed joy
+and demonstrate on skies' fair hues,
+this that Thou are
+not.
+Thus pauses he, mute,
+by Death's door, begging leave to Life,
+for pleasure is, even with this remedy,
+by means of it even,
+haunted over by black despair.
+
+Voice memo, October 2, 2018.</description>
+      <itunes:summary>It says, “For the Love of Sugar.”
+Indeed, I am
+not there.
+“No cataplasm so rare,
+collected from all simples that have virtue
+under the moon, can save the thing
+from death.” The distillation,
+a vial of essence whose powers restorative
+can make the dim shadow,
+Life, undesperate seem to them
+that trudge, toil for fare so brittle
+that wan and weak bare children's arms,
+more like Death's, outstretch ever
+to be warm.
+And half-deluded visions,
+not e'en memories of beauties,
+their daughters are,
+that not voluptuous or prodigal,
+nay, no buxom golden braid claims
+upon any heart aught.
+Since shriveled, dry besotted
+wenches, thirst in man can
+appease not.
+Here laughter breaks in delight,
+lightning-like and thunderous,
+this unctuous delectation of all
+that's good, even as if from granite worthiest
+water congealed into diamonds.
+Dispensing with everything,
+may Hades indeed here reign
+if but the pure
+secretion of man's utmost Hope would
+in images, sounds and sense far
+to him present just one second.
+And be succored thereon.
+And secure even then relief
+from savage fate.
+For so much the Deity pours,
+it seems, on him hate upon
+hate in his inglorious state.
+But now the cankerous
+shell displaced, shaken off by the solution
+to the reviled, by this vial's contents,
+which produce these visions of condensed joy
+and demonstrate on skies' fair hues,
+this that Thou are
+not.
+Thus pauses he, mute,
+by Death's door, begging leave to Life,
+for pleasure is, even with this remedy,
+by means of it even,
+haunted over by black despair.
+
+Voice memo, October 2, 2018.</itunes:summary>
+      <pubDate>Tue, 02 Oct 2018 23:20:08 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm164.mp4" length="21958739" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm164</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>289</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>178</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
