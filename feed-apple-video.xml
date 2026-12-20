@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 23:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:34:15 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9189,6 +9189,81 @@ Voice memo, March 24, 2025.</itunes:summary>
       <itunes:episode>194</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>45</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 957 — March 17, 2025</title>
+      <itunes:title>Voice Memo 957 — March 17, 2025</itunes:title>
+      <description>My heart is bereft.
+I've read it in anticipation.
+We did not get the live recording.
+I'm already
+betaken.
+You did not get the devastation.
+You got in me the arrest of the devastation.
+And as it turns out,
+as it turns out,
+the term meager.
+Therefore, nothing was lost.
+And we continue.
+So, the result is that meager
+traces its origins to the Latin
+macer, meaning lean or thin.
+Latin gave root to the Old French maigre,
+which was later adopted into Middle English as meager,
+eventually evolving into maigre, meager.
+Interestingly, there is also a cognate in Old English,
+mæger, which also means lean.
+This suggests that both the Latin and Germanic languages
+independently derive similar terms from a common
+Proto-European root, reflecting the concept of thinness or
+lack.
+That is absolutely fantastic.
+That is.
+We need to go prompt ChatGPT again.
+We continue recording,
+although we should stop.
+
+Voice memo, March 17, 2025.</description>
+      <itunes:summary>My heart is bereft.
+I've read it in anticipation.
+We did not get the live recording.
+I'm already
+betaken.
+You did not get the devastation.
+You got in me the arrest of the devastation.
+And as it turns out,
+as it turns out,
+the term meager.
+Therefore, nothing was lost.
+And we continue.
+So, the result is that meager
+traces its origins to the Latin
+macer, meaning lean or thin.
+Latin gave root to the Old French maigre,
+which was later adopted into Middle English as meager,
+eventually evolving into maigre, meager.
+Interestingly, there is also a cognate in Old English,
+mæger, which also means lean.
+This suggests that both the Latin and Germanic languages
+independently derive similar terms from a common
+Proto-European root, reflecting the concept of thinness or
+lack.
+That is absolutely fantastic.
+That is.
+We need to go prompt ChatGPT again.
+We continue recording,
+although we should stop.
+
+Voice memo, March 17, 2025.</itunes:summary>
+      <pubDate>Mon, 17 Mar 2025 20:43:06 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm957.mp4" length="17807806" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm957</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>325</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>131</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
