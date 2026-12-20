@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 23:40:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:54:34 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9189,6 +9189,59 @@ Voice memo, March 24, 2025.</itunes:summary>
       <itunes:episode>194</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>45</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 958 — March 17, 2025</title>
+      <itunes:title>Voice Memo 958 — March 17, 2025</itunes:title>
+      <description>Okay, let's get ChatGPT's answer to our question.
+We obviously, when we were bereft,
+did not reach to the end,
+and we were saved by a thought.
+And so let us conclude our thought here.
+The English word meager traces its origins to Latin macer,
+meaning lean or thin.
+The Latin term evolved—okay, but how does it trace
+to macer, is the question.
+Because there had to be a corruption between meager and
+macer.
+That's what we're exploring here,
+not whether it ultimately derived from there,
+from the Latin.
+Indeed it did.
+We can say that confidently.
+But whether or not the corruption was due to the Germanic
+influence is the ultimate question.
+
+Voice memo, March 17, 2025.</description>
+      <itunes:summary>Okay, let's get ChatGPT's answer to our question.
+We obviously, when we were bereft,
+did not reach to the end,
+and we were saved by a thought.
+And so let us conclude our thought here.
+The English word meager traces its origins to Latin macer,
+meaning lean or thin.
+The Latin term evolved—okay, but how does it trace
+to macer, is the question.
+Because there had to be a corruption between meager and
+macer.
+That's what we're exploring here,
+not whether it ultimately derived from there,
+from the Latin.
+Indeed it did.
+We can say that confidently.
+But whether or not the corruption was due to the Germanic
+influence is the ultimate question.
+
+Voice memo, March 17, 2025.</itunes:summary>
+      <pubDate>Mon, 17 Mar 2025 20:48:47 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm958.mp4" length="10431481" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm958</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>327</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>61</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
