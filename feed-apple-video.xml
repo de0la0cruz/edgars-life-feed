@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 23:47:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:44:01 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -14460,6 +14460,59 @@ Voice memo, October 24, 2018.</itunes:summary>
       <itunes:episode>183</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>228</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 169 — October 18, 2018</title>
+      <itunes:title>Voice Memo 169 — October 18, 2018</itunes:title>
+      <description>Optimism and pessimism from the road.
+Ah, the road.
+How it lends itself to both.
+Optimism and pessimism really have to do with hope.
+Optimism and pessimism really have to do with hope.
+A pessimist sees no hope.
+It is despair caused by a sense
+of predetermined fate.
+Pessimism, however,
+does not only have to be dishonorable.
+There is the love of fate,
+for example, facing fortune,
+good or bad, with a resolute,
+with a resoluteness that
+is almost offensive because of its
+cheerfulness and ease.
+There is honor in that.
+Where are these true pessimists?
+
+Voice memo, October 18, 2018.</description>
+      <itunes:summary>Optimism and pessimism from the road.
+Ah, the road.
+How it lends itself to both.
+Optimism and pessimism really have to do with hope.
+Optimism and pessimism really have to do with hope.
+A pessimist sees no hope.
+It is despair caused by a sense
+of predetermined fate.
+Pessimism, however,
+does not only have to be dishonorable.
+There is the love of fate,
+for example, facing fortune,
+good or bad, with a resolute,
+with a resoluteness that
+is almost offensive because of its
+cheerfulness and ease.
+There is honor in that.
+Where are these true pessimists?
+
+Voice memo, October 18, 2018.</itunes:summary>
+      <pubDate>Thu, 18 Oct 2018 22:32:12 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm169.mp4" length="8002698" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm169</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>277</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>63</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
