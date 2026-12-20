@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 20:51:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:03:18 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9236,6 +9236,61 @@ Voice memo, March 16, 2025.</itunes:summary>
       <itunes:episode>193</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>38</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 840 — March 12, 2025</title>
+      <itunes:title>Voice Memo 840 — March 12, 2025</itunes:title>
+      <description>Recording number two, the briefer of the two,
+the not-so-long, the not-20-minute or 18-minute,
+36-second recording, to be exactly precise,
+and withal the prophecy of destiny to entice my being,
+and to let me shiver and divine the miracles of this time,
+and testify to this beautiful day with my
+beautiful voice, enchanting into miracle-y time,
+and seeing this oracular divine thing.
+Let's see what ChatGPT have to say.
+Oh… Oh, I can't use the app
+while using the app.
+So we shan't see what ChatGPT has to say.
+We'll remain ignorant as to its documented response to our
+previous rambling, and so we'll go kind of blind,
+and in second place continue forth headlong on this
+dialogue, which in these events is all but my anologue,
+as there's not the time to pause here,
+is there?
+There's always a time to pause.
+
+Voice memo, March 12, 2025.</description>
+      <itunes:summary>Recording number two, the briefer of the two,
+the not-so-long, the not-20-minute or 18-minute,
+36-second recording, to be exactly precise,
+and withal the prophecy of destiny to entice my being,
+and to let me shiver and divine the miracles of this time,
+and testify to this beautiful day with my
+beautiful voice, enchanting into miracle-y time,
+and seeing this oracular divine thing.
+Let's see what ChatGPT have to say.
+Oh… Oh, I can't use the app
+while using the app.
+So we shan't see what ChatGPT has to say.
+We'll remain ignorant as to its documented response to our
+previous rambling, and so we'll go kind of blind,
+and in second place continue forth headlong on this
+dialogue, which in these events is all but my anologue,
+as there's not the time to pause here,
+is there?
+There's always a time to pause.
+
+Voice memo, March 12, 2025.</itunes:summary>
+      <pubDate>Wed, 12 Mar 2025 16:32:44 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm840.mp4" length="13703817" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm840</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>316</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>85</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
