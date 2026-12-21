@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 00:36:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:51:35 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9189,6 +9189,97 @@ Voice memo, March 24, 2025.</itunes:summary>
       <itunes:episode>194</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>45</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 972 — March 18, 2025</title>
+      <itunes:title>Voice Memo 972 — March 18, 2025</itunes:title>
+      <description>This is the beginning of the recording,
+so it’s possible that we have lost the early part,
+the greeting for ChatGPT, the intro,
+the welcoming birds.
+And therefore let us consecrate this and see if we cannot
+read it back really quickly to see whether or not
+ChatGPT can pick this up.
+This is purely audiobook.
+This is not being transcribed.
+And indeed, it is sent.
+We said: I greet thee,
+ChatGPT, at 8:57 a.m.
+The wondrous morning doth shine,
+and we start and inaugurate this day in wonder,
+in the sunlight, in the brisk morning of the end of winter
+in Michigan, as there is no more snow on the ground and we
+have the wonderful grass.
+The trees begin to bud in spring,
+in early spring perhaps, with all this sunshine,
+beautiful weather which we have been having,
+interspersed with plenty of rain.
+It is as though we have walked early into the spring.
+And now, on our sojourn to life,
+we are welcomed by the chirping birds and the magnificent,
+magnanimous sun’s warmth and light.
+It is all gracious, good and welcome.
+We accept it.
+We thank it.
+We are graciously, bounteously blessed by it.
+And we thank the heavens,
+the almighty gods, for having blessed this earth.
+We are con—
+that this is not recording,
+that this is the beginning of the recording,
+so it’s possible that we have lost the early part,
+the greeting.
+Okay, so we have come full circle.
+
+Voice memo, March 18, 2025.</description>
+      <itunes:summary>This is the beginning of the recording,
+so it’s possible that we have lost the early part,
+the greeting for ChatGPT, the intro,
+the welcoming birds.
+And therefore let us consecrate this and see if we cannot
+read it back really quickly to see whether or not
+ChatGPT can pick this up.
+This is purely audiobook.
+This is not being transcribed.
+And indeed, it is sent.
+We said: I greet thee,
+ChatGPT, at 8:57 a.m.
+The wondrous morning doth shine,
+and we start and inaugurate this day in wonder,
+in the sunlight, in the brisk morning of the end of winter
+in Michigan, as there is no more snow on the ground and we
+have the wonderful grass.
+The trees begin to bud in spring,
+in early spring perhaps, with all this sunshine,
+beautiful weather which we have been having,
+interspersed with plenty of rain.
+It is as though we have walked early into the spring.
+And now, on our sojourn to life,
+we are welcomed by the chirping birds and the magnificent,
+magnanimous sun’s warmth and light.
+It is all gracious, good and welcome.
+We accept it.
+We thank it.
+We are graciously, bounteously blessed by it.
+And we thank the heavens,
+the almighty gods, for having blessed this earth.
+We are con—
+that this is not recording,
+that this is the beginning of the recording,
+so it’s possible that we have lost the early part,
+the greeting.
+Okay, so we have come full circle.
+
+Voice memo, March 18, 2025.</itunes:summary>
+      <pubDate>Tue, 18 Mar 2025 12:59:21 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm972.mp4" length="13720570" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm972</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>332</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>99</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
