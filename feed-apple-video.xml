@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:29:09 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -18840,6 +18840,127 @@ Voice memo, February 17, 2019.</itunes:summary>
       <itunes:episode>223</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>47</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 202 — February 10, 2019</title>
+      <itunes:title>Voice Memo 202 — February 10, 2019</itunes:title>
+      <description>The book, The Will to Power.
+The question as to what being is seeks—
+The question as to what being is
+seeks the being of beings.
+All being is, for Nietzsche,
+a becoming.
+Such becoming, however, has a character of action and the
+activity of willing.
+But in its essence, will is will to power.
+That expression names what Nietzsche thinks when he asks
+the guiding question of philosophy.
+And for that reason, the name obtrudes as a title for his
+planned magnus opus, which, as we know,
+was not brought to fruition.
+What lies before us today as a book with the title The Will
+to Power contains preliminary drafts and fragmentary
+elaborations for that work.
+The outline plan according to which these fragments are
+ordered, the division into four books,
+and the titles of those books also stem from Nietzsche
+himself.
+At the outset, we should mention briefly the most important
+aspects of Nietzsche's life, the origins of the plans and
+preliminary drafts, and the later publication of these
+materials after Nietzsche's death.
+In a Protestant pastor's house in the year 1844,
+Nietzsche was born.
+As a student of classical philology in Leipzig in 1865,
+he came to know Schopenhauer's major work,
+The World as Will and Representation.
+During his last semester in Leipzig,
+in November, he came into personal contact with Richard
+Wagner.
+Apart from the world of the Greeks,
+which remained decisive for the whole of Nietzsche's life,
+although in the last years of his wakeful thinking it had
+to yield some ground to the world of Rome,
+Schopenhauer and Wagner were the earliest intellectually
+determinative forces.
+It's interesting because if you look at—if you look at the
+intellectual biography of Nietzsche, I think that's the
+title of a book, if not the subtitle of a book,
+you see that, in fact,
+okay, yes, that's true, they were early and influential.
+But his essays on Goethe,
+Hölderlin,
+Schiller precede his encounter with
+Richard Wagner and his delving—his
+assumption of Schopenhauer's philosophy.
+So, to what extent is Mr.
+Heidegger, Dr.
+Heidegger, fucking lying?
+
+Voice memo, February 10, 2019.</description>
+      <itunes:summary>The book, The Will to Power.
+The question as to what being is seeks—
+The question as to what being is
+seeks the being of beings.
+All being is, for Nietzsche,
+a becoming.
+Such becoming, however, has a character of action and the
+activity of willing.
+But in its essence, will is will to power.
+That expression names what Nietzsche thinks when he asks
+the guiding question of philosophy.
+And for that reason, the name obtrudes as a title for his
+planned magnus opus, which, as we know,
+was not brought to fruition.
+What lies before us today as a book with the title The Will
+to Power contains preliminary drafts and fragmentary
+elaborations for that work.
+The outline plan according to which these fragments are
+ordered, the division into four books,
+and the titles of those books also stem from Nietzsche
+himself.
+At the outset, we should mention briefly the most important
+aspects of Nietzsche's life, the origins of the plans and
+preliminary drafts, and the later publication of these
+materials after Nietzsche's death.
+In a Protestant pastor's house in the year 1844,
+Nietzsche was born.
+As a student of classical philology in Leipzig in 1865,
+he came to know Schopenhauer's major work,
+The World as Will and Representation.
+During his last semester in Leipzig,
+in November, he came into personal contact with Richard
+Wagner.
+Apart from the world of the Greeks,
+which remained decisive for the whole of Nietzsche's life,
+although in the last years of his wakeful thinking it had
+to yield some ground to the world of Rome,
+Schopenhauer and Wagner were the earliest intellectually
+determinative forces.
+It's interesting because if you look at—if you look at the
+intellectual biography of Nietzsche, I think that's the
+title of a book, if not the subtitle of a book,
+you see that, in fact,
+okay, yes, that's true, they were early and influential.
+But his essays on Goethe,
+Hölderlin,
+Schiller precede his encounter with
+Richard Wagner and his delving—his
+assumption of Schopenhauer's philosophy.
+So, to what extent is Mr.
+Heidegger, Dr.
+Heidegger, fucking lying?
+
+Voice memo, February 10, 2019.</itunes:summary>
+      <pubDate>Mon, 11 Feb 2019 03:04:20 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm202.mp4" length="22670949" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm202</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>334</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>174</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
