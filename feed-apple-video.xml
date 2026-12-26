@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 13:03:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:20:44 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -14992,6 +14992,77 @@ Voice memo, January 11, 2025.</itunes:summary>
       <itunes:episode>314</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>228</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 803 — January 11, 2025</title>
+      <itunes:title>Voice Memo 803 — January 11, 2025</itunes:title>
+      <description>Nepsis. The anti-hypnosis state.
+Ancient Greek for awake, alive, and overflowing.
+What’s awake in ancient Attic Greek, such as what Plato would use?
+So the opposite of hypnotic state.
+What would be the awake conscious state called by a philosopher
+in a philosophic sense, such as Plato, in one word?
+Use two if necessary, three if absolutely necessary, et cetera.
+This is provided that no single one word encapsulates the idea
+that I’m trying to say, and thus would be a backup option.
+So give me a word. I love nepsis. Gorgeous.
+And I just want to phrase it as the opposite of hypnosis.
+So you know hypnosis, what it means in terms of sleepy,
+trance-induced effects of the body.
+The actual opposite is through energetic outbursts
+of spontaneity and confidence, psychologically and creatively and lovingly.
+Generosity, magnanimity, just an outpouring of being induced by music,
+the right music under the right conditions, or anything other,
+like drugs or sex or the right words or literature or thought.
+So to correct above, it would not be optimists.
+Those who are induced by music in a positive and energetic way,
+they would be nepsists.
+And those nepsy, those happy nepsy, in the camp of the nepsy,
+we sang and we rang and we joyfully brang all the jolly golly glee.
+For we ran free in the harmony and forever in spirit and joy,
+we brought forth a new generation of beings
+that transcended time, space, and everything
+and brought once liberation to us again.
+
+Voice memo, January 11, 2025.</description>
+      <itunes:summary>Nepsis. The anti-hypnosis state.
+Ancient Greek for awake, alive, and overflowing.
+What’s awake in ancient Attic Greek, such as what Plato would use?
+So the opposite of hypnotic state.
+What would be the awake conscious state called by a philosopher
+in a philosophic sense, such as Plato, in one word?
+Use two if necessary, three if absolutely necessary, et cetera.
+This is provided that no single one word encapsulates the idea
+that I’m trying to say, and thus would be a backup option.
+So give me a word. I love nepsis. Gorgeous.
+And I just want to phrase it as the opposite of hypnosis.
+So you know hypnosis, what it means in terms of sleepy,
+trance-induced effects of the body.
+The actual opposite is through energetic outbursts
+of spontaneity and confidence, psychologically and creatively and lovingly.
+Generosity, magnanimity, just an outpouring of being induced by music,
+the right music under the right conditions, or anything other,
+like drugs or sex or the right words or literature or thought.
+So to correct above, it would not be optimists.
+Those who are induced by music in a positive and energetic way,
+they would be nepsists.
+And those nepsy, those happy nepsy, in the camp of the nepsy,
+we sang and we rang and we joyfully brang all the jolly golly glee.
+For we ran free in the harmony and forever in spirit and joy,
+we brought forth a new generation of beings
+that transcended time, space, and everything
+and brought once liberation to us again.
+
+Voice memo, January 11, 2025.</itunes:summary>
+      <pubDate>Sun, 12 Jan 2025 00:51:14 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm803.mp4" length="29404231" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm803</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>360</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>127</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
