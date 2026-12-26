@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 18:12:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:23:24 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -11937,6 +11937,85 @@ Voice memo, March 17, 2025.</itunes:summary>
       <itunes:episode>330</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>227</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 960 — March 17, 2025</title>
+      <itunes:title>Voice Memo 960 — March 17, 2025</itunes:title>
+      <description>The English word “meager” originates from the Latin adjective “macer,” meaning “lean.”
+Spanish is “magro.” Oh, dang!
+Latin didn’t make it very far.
+Portuguese is “magro.” Italian is “magro.” These transformations illustrate the linguistic shifts from
+Latin to modern Romance languages.
+Similarity between Latin “macer” and Germanic “magras” stems—
+This is a complete douchebaggery.
+AI is wrong here, and I need to correct you,
+because you’re regarding the influence of physicality and space.
+This is what the etymologists don’t realize,
+is that wars and occupations happened,
+and interchange and proximity of language happened.
+Language happened between— It needs—
+Etymology needs to be contextualized into history,
+such as your previous response was.
+That was the most apt response that you’ve given me so far.
+This response is crap, and it’s garbage.
+You had nuance back then.
+You told me that there was an occupation from the fifth to the
+such-and-such century, and that there was fifteen percent descendants of Germanic language into
+the French vocabulary. Therefore, it’s highly possible that “macer,” rather than being absolutely
+the derivative of, uh— It was already present in the language,
+and therefore it might be the true derivative.
+But at a certain point,
+it was replaced by the Germanic “magra,” which was already close and therefore
+easily replaceable in their vocabulary.
+And this could be the true origin if you looked at the scholarly
+text. We might jump into ScholarGPT and get a better answer than you
+can perhaps derive from your vague sources of information,
+such as what the open-source internet can tell you,
+rather than scholarly research.
+
+Voice memo, March 17, 2025.</description>
+      <itunes:summary>The English word “meager” originates from the Latin adjective “macer,” meaning “lean.”
+Spanish is “magro.” Oh, dang!
+Latin didn’t make it very far.
+Portuguese is “magro.” Italian is “magro.” These transformations illustrate the linguistic shifts from
+Latin to modern Romance languages.
+Similarity between Latin “macer” and Germanic “magras” stems—
+This is a complete douchebaggery.
+AI is wrong here, and I need to correct you,
+because you’re regarding the influence of physicality and space.
+This is what the etymologists don’t realize,
+is that wars and occupations happened,
+and interchange and proximity of language happened.
+Language happened between— It needs—
+Etymology needs to be contextualized into history,
+such as your previous response was.
+That was the most apt response that you’ve given me so far.
+This response is crap, and it’s garbage.
+You had nuance back then.
+You told me that there was an occupation from the fifth to the
+such-and-such century, and that there was fifteen percent descendants of Germanic language into
+the French vocabulary. Therefore, it’s highly possible that “macer,” rather than being absolutely
+the derivative of, uh— It was already present in the language,
+and therefore it might be the true derivative.
+But at a certain point,
+it was replaced by the Germanic “magra,” which was already close and therefore
+easily replaceable in their vocabulary.
+And this could be the true origin if you looked at the scholarly
+text. We might jump into ScholarGPT and get a better answer than you
+can perhaps derive from your vague sources of information,
+such as what the open-source internet can tell you,
+rather than scholarly research.
+
+Voice memo, March 17, 2025.</itunes:summary>
+      <pubDate>Mon, 17 Mar 2025 20:53:06 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm960.mp4" length="24508484" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm960</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>371</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>130</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
