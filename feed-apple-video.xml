@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 14:14:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:03:28 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -15484,6 +15484,121 @@ Voice memo, January 11, 2025.</itunes:summary>
       <itunes:episode>308</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>152</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 796 — January 11, 2025</title>
+      <itunes:title>Voice Memo 796 — January 11, 2025</itunes:title>
+      <description>Living on the Borderlines. Chaos,
+Creation, and the Pursuit of Clarity.
+Preface.
+This document constitutes roughly two days of my conversations with AI.
+After some contemplation, I decided to publish the exchanges largely as they are,
+with minimal editing and significant reliance on AI for formatting and transcription.
+Every word in this text was originally spoken and subsequently transcribed,
+making it not only a collection of thoughts,
+but also a raw stream of consciousness captured in real time.
+Initially, I treated AI’s responses as valuable repositories of information,
+something I might learn from in the future.
+And they are. But then a deeper realization dawned on me.
+In these interactions, the unpredictable variable was never the AI.
+It was myself. I brought the necessary chaos,
+the unexpected leaps, the spark of poetic thinking.
+Aristotle once suggested that genius lies in the ability to craft new metaphors,
+to create conceptual bridges where none previously existed.
+This creative leap is beyond algorithmic calculation.
+And it is precisely here that human originality asserts itself against the ordered rationality
+of AI.
+History’s great poet-thinkers have left us modes of seeing,
+lenses to interpret reality, and a sparse handful of those insights have managed to
+persist beyond their moment, enduring into eternity.
+Rarely does an individual offer a new contribution capable of withstanding the ceaseless churn
+of time and distraction. And yet,
+it is these few rare insights that find their way into the fabric of
+human thought, becoming something greater,
+enduring truths amid the transient noise.
+Our world, overwhelmed by frenetic media and incessant narratives,
+often robs us of our originality.
+We are handed preformed personas,
+traits and stories with which we might make ourselves.
+These constructs, however, hold no substance.
+They’re imitations, thin shadows of inauthenticity.
+Some, unfortunately, remain lost within these false representations for long stretches of life.
+Yet I believe deeply that each person,
+at some crucial moment, returns to their true authentic self.
+They stand face to face with existence,
+no longer isolated, and finally glimpse the beauty of life,
+its joy, its tragedy, its totality.
+This is what I have attempted to capture here.
+A meeting of the authentic self with the chaotic flow of thought.
+Whether it produces insight, folly,
+or merely fleeting impressions, I leave for you to decide.
+But in publishing this, I offer my raw voice,
+unfiltered and unrestrained, in the hope that it may resonate even slightly with the
+enduring echoes of human creativity.
+E.D. January 10th, 2025. TLDR.
+This book is a raw—
+
+Voice memo, January 11, 2025.</description>
+      <itunes:summary>Living on the Borderlines. Chaos,
+Creation, and the Pursuit of Clarity.
+Preface.
+This document constitutes roughly two days of my conversations with AI.
+After some contemplation, I decided to publish the exchanges largely as they are,
+with minimal editing and significant reliance on AI for formatting and transcription.
+Every word in this text was originally spoken and subsequently transcribed,
+making it not only a collection of thoughts,
+but also a raw stream of consciousness captured in real time.
+Initially, I treated AI’s responses as valuable repositories of information,
+something I might learn from in the future.
+And they are. But then a deeper realization dawned on me.
+In these interactions, the unpredictable variable was never the AI.
+It was myself. I brought the necessary chaos,
+the unexpected leaps, the spark of poetic thinking.
+Aristotle once suggested that genius lies in the ability to craft new metaphors,
+to create conceptual bridges where none previously existed.
+This creative leap is beyond algorithmic calculation.
+And it is precisely here that human originality asserts itself against the ordered rationality
+of AI.
+History’s great poet-thinkers have left us modes of seeing,
+lenses to interpret reality, and a sparse handful of those insights have managed to
+persist beyond their moment, enduring into eternity.
+Rarely does an individual offer a new contribution capable of withstanding the ceaseless churn
+of time and distraction. And yet,
+it is these few rare insights that find their way into the fabric of
+human thought, becoming something greater,
+enduring truths amid the transient noise.
+Our world, overwhelmed by frenetic media and incessant narratives,
+often robs us of our originality.
+We are handed preformed personas,
+traits and stories with which we might make ourselves.
+These constructs, however, hold no substance.
+They’re imitations, thin shadows of inauthenticity.
+Some, unfortunately, remain lost within these false representations for long stretches of life.
+Yet I believe deeply that each person,
+at some crucial moment, returns to their true authentic self.
+They stand face to face with existence,
+no longer isolated, and finally glimpse the beauty of life,
+its joy, its tragedy, its totality.
+This is what I have attempted to capture here.
+A meeting of the authentic self with the chaotic flow of thought.
+Whether it produces insight, folly,
+or merely fleeting impressions, I leave for you to decide.
+But in publishing this, I offer my raw voice,
+unfiltered and unrestrained, in the hope that it may resonate even slightly with the
+enduring echoes of human creativity.
+E.D. January 10th, 2025. TLDR.
+This book is a raw—
+
+Voice memo, January 11, 2025.</itunes:summary>
+      <pubDate>Sun, 12 Jan 2025 00:20:26 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm796.mp4" length="48910041" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm796</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>364</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>258</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
