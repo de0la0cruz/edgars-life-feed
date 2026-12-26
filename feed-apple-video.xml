@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 00:34:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:58:18 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -18161,6 +18161,93 @@ Voice memo, April 15, 2019.</itunes:summary>
       <itunes:episode>228</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>146</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 229 — April 11, 2019</title>
+      <itunes:title>Voice Memo 229 — April 11, 2019</itunes:title>
+      <description>The shortest way to accurate judgment: sense.
+To sense beyond devoir,
+even to transgress.
+To sense beyond devoir,
+even to transgress.
+Se livrer à la vie.
+Deliver us from, to rewrite
+as, deliver myself into
+life.
+Pensée courante.
+Far from being untimely,
+or meditations.
+They are like divulgations while on
+the run. Half words and full
+thoughts.
+So, a series of operative
+words, a notebook of imperatives—no,
+on scraps of paper,
+mud-drenched, closer
+to feast songs.
+Constant interruption.
+For elevation, almost no
+profondeur.
+Residue of a spirit in flight.
+A collection that undoes libraries,
+renders knowing obsolete.
+Déraison des bacchantes.
+But do we come to the question of utility?
+If there is any utility or inutility—merci
+beaucoup—if there is any utility
+or inutility,
+it is that we have trampled over all writers of manuals.
+What are they to us with their rubrics?
+There’s too much laughter in us for our
+eyes to pause on words.
+
+Voice memo, April 11, 2019.</description>
+      <itunes:summary>The shortest way to accurate judgment: sense.
+To sense beyond devoir,
+even to transgress.
+To sense beyond devoir,
+even to transgress.
+Se livrer à la vie.
+Deliver us from, to rewrite
+as, deliver myself into
+life.
+Pensée courante.
+Far from being untimely,
+or meditations.
+They are like divulgations while on
+the run. Half words and full
+thoughts.
+So, a series of operative
+words, a notebook of imperatives—no,
+on scraps of paper,
+mud-drenched, closer
+to feast songs.
+Constant interruption.
+For elevation, almost no
+profondeur.
+Residue of a spirit in flight.
+A collection that undoes libraries,
+renders knowing obsolete.
+Déraison des bacchantes.
+But do we come to the question of utility?
+If there is any utility or inutility—merci
+beaucoup—if there is any utility
+or inutility,
+it is that we have trampled over all writers of manuals.
+What are they to us with their rubrics?
+There’s too much laughter in us for our
+eyes to pause on words.
+
+Voice memo, April 11, 2019.</itunes:summary>
+      <pubDate>Thu, 11 Apr 2019 20:04:25 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm229.mp4" length="22721685" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm229</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>337</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>124</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
