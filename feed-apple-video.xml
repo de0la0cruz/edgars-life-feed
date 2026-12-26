@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 15:03:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:12:56 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -4765,6 +4765,27 @@ Voice memo, August 18, 2025.</itunes:summary>
       <itunes:episode>348</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1515 — August 18, 2025</title>
+      <itunes:title>Voice Memo 1515 — August 18, 2025</itunes:title>
+      <description>All right.
+Child’s play.
+
+Voice memo, August 18, 2025.</description>
+      <itunes:summary>All right.
+Child’s play.
+
+Voice memo, August 18, 2025.</itunes:summary>
+      <pubDate>Tue, 19 Aug 2025 03:00:47 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1515.mp4" length="4265578" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1515</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>365</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>22</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
