@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 12:13:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:16:22 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -5162,6 +5162,53 @@ Voice memo, August 15, 2025.</itunes:summary>
       <itunes:episode>201</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>88</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1480 — August 15, 2025</title>
+      <itunes:title>Voice Memo 1480 — August 15, 2025</itunes:title>
+      <description>The angelic wait time of ChatGPT
+has made it so that I must record.
+And we’ll do it to the extent that
+I have a backup because I lost
+ten minutes of pure rant of divine glory
+to the irregularities of ChatGPT,
+to which I hold too much resentment to talk about.
+And the fact that I even endeavor to do this
+is testimony to my inability to waste time
+with the time-wasting artifices of ChatGPT.
+It’s my fault, though, we’re not backing up.
+And I declared it a trust unto fate,
+and may—and may fate
+not always favor me.
+That’s it.
+
+Voice memo, August 15, 2025.</description>
+      <itunes:summary>The angelic wait time of ChatGPT
+has made it so that I must record.
+And we’ll do it to the extent that
+I have a backup because I lost
+ten minutes of pure rant of divine glory
+to the irregularities of ChatGPT,
+to which I hold too much resentment to talk about.
+And the fact that I even endeavor to do this
+is testimony to my inability to waste time
+with the time-wasting artifices of ChatGPT.
+It’s my fault, though, we’re not backing up.
+And I declared it a trust unto fate,
+and may—and may fate
+not always favor me.
+That’s it.
+
+Voice memo, August 15, 2025.</itunes:summary>
+      <pubDate>Sat, 16 Aug 2025 02:53:01 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1480.mp4" length="15371535" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1480</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>357</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>66</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
