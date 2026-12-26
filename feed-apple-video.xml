@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 10:08:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:04:25 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -641,6 +641,43 @@ Voice memo, September 19, 2025.</itunes:summary>
       <itunes:episode>345</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>32</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1795 — September 9, 2025</title>
+      <itunes:title>Voice Memo 1795 — September 9, 2025</itunes:title>
+      <description>There are two versions below,
+which are two transcriptions of the same audio text
+by different software,
+each with varying degrees of exactitude and specificity.
+Please give me a fully synthesized version
+of the most likely but completely verbatim copy of the entire text
+that perhaps indicates variants
+where you're unsure of which should be preferred,
+with a more likely version not in brackets,
+and give me a fully consolidated, complete, without omission text.
+
+Voice memo, September 9, 2025.</description>
+      <itunes:summary>There are two versions below,
+which are two transcriptions of the same audio text
+by different software,
+each with varying degrees of exactitude and specificity.
+Please give me a fully synthesized version
+of the most likely but completely verbatim copy of the entire text
+that perhaps indicates variants
+where you're unsure of which should be preferred,
+with a more likely version not in brackets,
+and give me a fully consolidated, complete, without omission text.
+
+Voice memo, September 9, 2025.</itunes:summary>
+      <pubDate>Tue, 09 Sep 2025 17:48:19 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1795.mp4" length="9592688" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1795</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>354</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>43</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
