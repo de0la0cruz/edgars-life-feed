@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 01:19:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:02:10 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9146,6 +9146,107 @@ Voice memo, March 31, 2025.</itunes:summary>
       <itunes:episode>297</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>238</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1047 — March 26, 2025</title>
+      <itunes:title>Voice Memo 1047 — March 26, 2025</itunes:title>
+      <description>I greet thee, ChatGPT, at
+12:26 p.m., March 26, 2025.
+A day of glory, a day of grace,
+a day of truth, a day of understanding.
+So we were talking about Deleuze,
+the velocities of thought.
+We're continuing along.
+We talked, first of all,
+of the velocity of thought.
+Thought as a creative functionality,
+functioning thing.
+Concepts as fluid, not fixed structures.
+This is completely in coherence with our idea of the
+deconstruction of ideas.
+The fluidity of notions is a beautiful way to put it.
+Concepts are fluid.
+They go from one thing to another.
+They change.
+They adapt according to the circumstances and context.
+This is the nature of language.
+This is the nature of understanding.
+This is the nature of life and reality as we know it.
+So, the critique of static and fixed identity.
+Against static identity.
+What a beautiful lecture.
+The futability—the fluidity and mobility of thought.
+ChatGPT, we have a question.
+Thank you for providing the framework.
+We have a specific question regarding point number two,
+against static identity.
+What philosophical groundwork does Deleuze lay to justify
+the fluidity of concepts?
+We see that he opposes it,
+but what is the framework,
+or what is the context of his opposition?
+It is—is it just a blatant defile—defiance?
+Is it using a historical author such as Spinoza
+and elaborating his works and thoughts?
+How does Deleuze present his theory of
+fluidity and mobility against stability?
+ChatGPT did not catch that.
+We'll go to the audiobook.
+
+Voice memo, March 26, 2025.</description>
+      <itunes:summary>I greet thee, ChatGPT, at
+12:26 p.m., March 26, 2025.
+A day of glory, a day of grace,
+a day of truth, a day of understanding.
+So we were talking about Deleuze,
+the velocities of thought.
+We're continuing along.
+We talked, first of all,
+of the velocity of thought.
+Thought as a creative functionality,
+functioning thing.
+Concepts as fluid, not fixed structures.
+This is completely in coherence with our idea of the
+deconstruction of ideas.
+The fluidity of notions is a beautiful way to put it.
+Concepts are fluid.
+They go from one thing to another.
+They change.
+They adapt according to the circumstances and context.
+This is the nature of language.
+This is the nature of understanding.
+This is the nature of life and reality as we know it.
+So, the critique of static and fixed identity.
+Against static identity.
+What a beautiful lecture.
+The futability—the fluidity and mobility of thought.
+ChatGPT, we have a question.
+Thank you for providing the framework.
+We have a specific question regarding point number two,
+against static identity.
+What philosophical groundwork does Deleuze lay to justify
+the fluidity of concepts?
+We see that he opposes it,
+but what is the framework,
+or what is the context of his opposition?
+It is—is it just a blatant defile—defiance?
+Is it using a historical author such as Spinoza
+and elaborating his works and thoughts?
+How does Deleuze present his theory of
+fluidity and mobility against stability?
+ChatGPT did not catch that.
+We'll go to the audiobook.
+
+Voice memo, March 26, 2025.</itunes:summary>
+      <pubDate>Wed, 26 Mar 2025 16:25:47 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1047.mp4" length="37848394" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1047</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>339</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>190</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
