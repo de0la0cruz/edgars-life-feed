@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 13:20:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:24:04 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -9751,6 +9751,81 @@ Voice memo, April 11, 2025.</itunes:summary>
       <itunes:episode>196</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>3</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1128 — April 7, 2025</title>
+      <itunes:title>Voice Memo 1128 — April 7, 2025</itunes:title>
+      <description>What we didn’t do was the entire process
+that I was sitting and dictating gold,
+which is going into the book itself, didn’t make it.
+And as I learned, the process itself is a lived ontology that I’m proposing.
+Therefore, it only makes sense in a sort of amazing recursive action
+that if we’re living the philosophy by writing the articles,
+and we’re including the article writing process in the book already,
+why not include that in the movie?
+It just only makes sense and is logical.
+I guess I’ll be doing a lot less pacing,
+but I will still be creating the movie and the book.
+So right now, where am I at? I have already named the book.
+The name of the book coming out, it is a heater.
+Be prepared. Not for everyone. Trigger warning times a thousand.
+Yada, yada, yada. It is called
+“Pornotheology, A Manifesto of Exposed Love,
+Where God Meets Skin, Where Scripture Moans.”
+Literally the title that I’m writing.
+And it is meant to rupture a lot of things,
+and you’re going to just see what it’s all about.
+I’m actually writing the articles right now.
+I have written the seven articles.
+And yet, um, they’re not cohesive enough.
+They’re not, they don’t resonate. They’re still primordial.
+It’s a first pass. I was going to do them recursively,
+but then I had an idea just now as I was finishing something that I was doing.
+So I’m just going to head back to it
+and just continue on doing what I was doing.
+So just watch, I guess. Don’t be amused.
+
+Voice memo, April 7, 2025.</description>
+      <itunes:summary>What we didn’t do was the entire process
+that I was sitting and dictating gold,
+which is going into the book itself, didn’t make it.
+And as I learned, the process itself is a lived ontology that I’m proposing.
+Therefore, it only makes sense in a sort of amazing recursive action
+that if we’re living the philosophy by writing the articles,
+and we’re including the article writing process in the book already,
+why not include that in the movie?
+It just only makes sense and is logical.
+I guess I’ll be doing a lot less pacing,
+but I will still be creating the movie and the book.
+So right now, where am I at? I have already named the book.
+The name of the book coming out, it is a heater.
+Be prepared. Not for everyone. Trigger warning times a thousand.
+Yada, yada, yada. It is called
+“Pornotheology, A Manifesto of Exposed Love,
+Where God Meets Skin, Where Scripture Moans.”
+Literally the title that I’m writing.
+And it is meant to rupture a lot of things,
+and you’re going to just see what it’s all about.
+I’m actually writing the articles right now.
+I have written the seven articles.
+And yet, um, they’re not cohesive enough.
+They’re not, they don’t resonate. They’re still primordial.
+It’s a first pass. I was going to do them recursively,
+but then I had an idea just now as I was finishing something that I was doing.
+So I’m just going to head back to it
+and just continue on doing what I was doing.
+So just watch, I guess. Don’t be amused.
+
+Voice memo, April 7, 2025.</itunes:summary>
+      <pubDate>Tue, 08 Apr 2025 03:39:04 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1128.mp4" length="27718934" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1128</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>361</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>148</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
