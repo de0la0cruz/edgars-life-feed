@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 04:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:03:37 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -2224,6 +2224,73 @@ Voice memo, August 29, 2025.</itunes:summary>
       <itunes:episode>270</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>32</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Cutting Repetition While Keeping the Voice</title>
+      <itunes:title>Cutting Repetition While Keeping the Voice</itunes:title>
+      <description>Make sure that I'm not repeating,
+that things are said as concisely as possible
+without ruining the tone or the voice,
+and surgically keeping it as verbatim as possible,
+modifying the voice where necessary to elevate it,
+as I've just said,
+and make it consistent
+with the edits that you'll make in reducing redundancies
+and essentially streamlining,
+but keeping tone,
+voice exactly the same,
+everything unchanged, but just,
+you know,
+cutting out the fluff,
+the, the stuff that doesn't need to be there
+and that will annoy,
+definitely annoy,
+especially in its repetitiveness,
+and especially if done a lot
+or in an excessive amount,
+or just a lot of adjectives,
+like “just,” would tend to annoy.
+So be selective. Be precise and be humorous and light
+and abundantly intelligent and smart and multi-level and
+deep.
+
+Voice memo, August 27, 2025.</description>
+      <itunes:summary>Make sure that I'm not repeating,
+that things are said as concisely as possible
+without ruining the tone or the voice,
+and surgically keeping it as verbatim as possible,
+modifying the voice where necessary to elevate it,
+as I've just said,
+and make it consistent
+with the edits that you'll make in reducing redundancies
+and essentially streamlining,
+but keeping tone,
+voice exactly the same,
+everything unchanged, but just,
+you know,
+cutting out the fluff,
+the, the stuff that doesn't need to be there
+and that will annoy,
+definitely annoy,
+especially in its repetitiveness,
+and especially if done a lot
+or in an excessive amount,
+or just a lot of adjectives,
+like “just,” would tend to annoy.
+So be selective. Be precise and be humorous and light
+and abundantly intelligent and smart and multi-level and
+deep.
+
+Voice memo, August 27, 2025.</itunes:summary>
+      <pubDate>Thu, 28 Aug 2025 03:39:55 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1621.mp4" length="29434164" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1621</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>344</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>233</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
