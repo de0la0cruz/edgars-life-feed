@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 14:10:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:14:52 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -14877,6 +14877,79 @@ Voice memo, January 24, 2025.</itunes:summary>
       <itunes:episode>279</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>306</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 811 — January 12, 2025</title>
+      <itunes:title>Voice Memo 811 — January 12, 2025</itunes:title>
+      <description>January lights. A public sacrifice or a shining act of hope?
+To see large, ostentatious Christmas displays still out on the tenth of January
+in their full splendor and complexity gives me great hope,
+because energy today is the whale oil of Melville’s Moby-Dick.
+To cry out so loudly to the public at this great expense, this holocaust,
+this sacrifice at the temple of the front lawn for optimism and joy and lightness.
+It’s a very paradoxical stance and probably viewed this way. Quite…
+All right, erotically, as rightly, it’s just the season.
+What the—oh my God.
+In memory and wonderful cherished moments are worth the expense,
+and let it last for as long as it may.
+Or they’re waiting for a specific religious day or something,
+but who’s to say when it should end and that this is long?
+I’m just marveled that this still, to me, at this length already,
+so much having happened since then, it seems like six months or a year.
+Not so long. Not a month. Um, then I’m just amazed that, you know,
+the endurance and long-standing faith and joy and celebration
+that must echo and thunder in those halls.
+And so robust must the frame of the house be to withstand such continuous laughter
+and raucous wonder and mirth, that the rocky cheeks—that the ruddy cheeks
+of the children that tumble about so freely and carelessly,
+and the parents equally, but with more delicate and intentional motion,
+ultimately into the bedroom, the other playground of mirth and fun,
+but in the end bearing so heavily on the frame of the house and existence
+that, in fact, it shows, therefore and thereby, its lightness and its airy quality,
+its delicacy and grace and rarity and excellence and beauty and exquisiteness and fineness,
+and should be encouraged and looked for and acknowledged and revered and applauded
+and watched intently, learned from and then moved on from.
+
+Voice memo, January 12, 2025.</description>
+      <itunes:summary>January lights. A public sacrifice or a shining act of hope?
+To see large, ostentatious Christmas displays still out on the tenth of January
+in their full splendor and complexity gives me great hope,
+because energy today is the whale oil of Melville’s Moby-Dick.
+To cry out so loudly to the public at this great expense, this holocaust,
+this sacrifice at the temple of the front lawn for optimism and joy and lightness.
+It’s a very paradoxical stance and probably viewed this way. Quite…
+All right, erotically, as rightly, it’s just the season.
+What the—oh my God.
+In memory and wonderful cherished moments are worth the expense,
+and let it last for as long as it may.
+Or they’re waiting for a specific religious day or something,
+but who’s to say when it should end and that this is long?
+I’m just marveled that this still, to me, at this length already,
+so much having happened since then, it seems like six months or a year.
+Not so long. Not a month. Um, then I’m just amazed that, you know,
+the endurance and long-standing faith and joy and celebration
+that must echo and thunder in those halls.
+And so robust must the frame of the house be to withstand such continuous laughter
+and raucous wonder and mirth, that the rocky cheeks—that the ruddy cheeks
+of the children that tumble about so freely and carelessly,
+and the parents equally, but with more delicate and intentional motion,
+ultimately into the bedroom, the other playground of mirth and fun,
+but in the end bearing so heavily on the frame of the house and existence
+that, in fact, it shows, therefore and thereby, its lightness and its airy quality,
+its delicacy and grace and rarity and excellence and beauty and exquisiteness and fineness,
+and should be encouraged and looked for and acknowledged and revered and applauded
+and watched intently, learned from and then moved on from.
+
+Voice memo, January 12, 2025.</itunes:summary>
+      <pubDate>Sun, 12 Jan 2025 06:11:48 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm811.mp4" length="29767828" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm811</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>363</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>162</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
