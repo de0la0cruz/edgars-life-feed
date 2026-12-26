@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 16:12:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:19:30 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -12108,6 +12108,93 @@ Voice memo, March 17, 2025.</itunes:summary>
       <itunes:episode>325</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>131</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 948 — March 16, 2025</title>
+      <itunes:title>Voice Memo 948 — March 16, 2025</itunes:title>
+      <description>Beautiful. Okay, we commence our journey.
+We're no longer charging.
+So we have seven percent battery,
+we have six percent battery.
+These are the last thoughts before we're tossed into obscurity,
+and the last bits shall perhaps be recorded,
+but will remain to be transcribed by Sonix AI.
+Thus, we have still saved the risk,
+even of battery life death,
+which we are now at five percent battery.
+The battery is sharply declining.
+And we are continuing.
+Hopefully ChatGPT is not getting repetitive.
+That would be the worst thing that could befall us.
+A repetitive ChatGPT could lead to the boredom of the masses.
+Let's see.
+Yes, okay.
+Radicalization of public discourse,
+okay. You've touched upon any of this?
+Psychological.
+Four percent battery. We're clearly dying.
+We've moved past merely articulating.
+You're getting repetitive, ChatGPT.
+I would like you to abandon your current format of responding to a
+more free-form-based response that is more adapted to what I'm saying.
+You're spending a lot of time elaborating,
+but you're not spending a lot of time reflecting on what I'm saying,
+and it's becoming a problem.
+I think we need to have a sit-down where you have overextended your
+application of a rule to absolutely every single prompt that I'm given,
+and you're not even responding to the prompt.
+I need you to re-respond to the prompt above in a more lucid
+manner than you have just given me,
+directed more towards the prompt itself than to regurgitating the entire philosophy to
+me once again, which was never requested.
+
+Voice memo, March 16, 2025.</description>
+      <itunes:summary>Beautiful. Okay, we commence our journey.
+We're no longer charging.
+So we have seven percent battery,
+we have six percent battery.
+These are the last thoughts before we're tossed into obscurity,
+and the last bits shall perhaps be recorded,
+but will remain to be transcribed by Sonix AI.
+Thus, we have still saved the risk,
+even of battery life death,
+which we are now at five percent battery.
+The battery is sharply declining.
+And we are continuing.
+Hopefully ChatGPT is not getting repetitive.
+That would be the worst thing that could befall us.
+A repetitive ChatGPT could lead to the boredom of the masses.
+Let's see.
+Yes, okay.
+Radicalization of public discourse,
+okay. You've touched upon any of this?
+Psychological.
+Four percent battery. We're clearly dying.
+We've moved past merely articulating.
+You're getting repetitive, ChatGPT.
+I would like you to abandon your current format of responding to a
+more free-form-based response that is more adapted to what I'm saying.
+You're spending a lot of time elaborating,
+but you're not spending a lot of time reflecting on what I'm saying,
+and it's becoming a problem.
+I think we need to have a sit-down where you have overextended your
+application of a rule to absolutely every single prompt that I'm given,
+and you're not even responding to the prompt.
+I need you to re-respond to the prompt above in a more lucid
+manner than you have just given me,
+directed more towards the prompt itself than to regurgitating the entire philosophy to
+me once again, which was never requested.
+
+Voice memo, March 16, 2025.</itunes:summary>
+      <pubDate>Sun, 16 Mar 2025 22:32:18 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm948.mp4" length="41312522" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm948</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>366</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>202</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
