@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 04:01:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:12:59 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -472,6 +472,93 @@ Voice memo, September 30, 2025.</itunes:summary>
       <itunes:episode>290</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>91</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Rhyme and Power</title>
+      <itunes:title>Rhyme and Power</itunes:title>
+      <description>And here we're,
+we're going to get subversive.
+Poetry, meter, rhyme as structure,
+number as recurrent structure,
+rhyme as recurrent structure of unique identifiables.
+Each rhyme is a different word,
+but the same sound phonically.
+But rhyme is an epiphenomenal phenomenon.
+In other words,
+it is grammatical play with phonic implications.
+The phonic implications are hypnotic,
+ritual, sacred, divine.
+They are meta-truth.
+They are entrainment.
+They are what's more powerful than truth.
+They are magic.
+And number.
+As number.
+Cannot enchant.
+It is imminent.
+Rhyme.
+Structured, infinite repetition of id—identities,
+even in stasis,
+even in harmonics,
+is hypnotic, sacred,
+divine.
+Because it bypasses agency in others.
+Rhythm is power.
+Math is the mask of power.
+The funny thing is,
+music, culture, and science culture,
+in terms of mass population impact,
+are very hypocritically intertwined.
+They operate on the basis of each other,
+but yet they subvert each other.
+
+Voice memo, September 25, 2025.</description>
+      <itunes:summary>And here we're,
+we're going to get subversive.
+Poetry, meter, rhyme as structure,
+number as recurrent structure,
+rhyme as recurrent structure of unique identifiables.
+Each rhyme is a different word,
+but the same sound phonically.
+But rhyme is an epiphenomenal phenomenon.
+In other words,
+it is grammatical play with phonic implications.
+The phonic implications are hypnotic,
+ritual, sacred, divine.
+They are meta-truth.
+They are entrainment.
+They are what's more powerful than truth.
+They are magic.
+And number.
+As number.
+Cannot enchant.
+It is imminent.
+Rhyme.
+Structured, infinite repetition of id—identities,
+even in stasis,
+even in harmonics,
+is hypnotic, sacred,
+divine.
+Because it bypasses agency in others.
+Rhythm is power.
+Math is the mask of power.
+The funny thing is,
+music, culture, and science culture,
+in terms of mass population impact,
+are very hypocritically intertwined.
+They operate on the basis of each other,
+but yet they subvert each other.
+
+Voice memo, September 25, 2025.</itunes:summary>
+      <pubDate>Fri, 26 Sep 2025 00:07:19 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1912.mp4" length="45947587" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1912</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>343</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>162</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
