@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 10:03:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:08:30 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -334,6 +334,63 @@ Voice memo, January 29, 2026.</itunes:summary>
       <itunes:episode>281</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>34</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 2176 — November 25, 2025</title>
+      <itunes:title>Voice Memo 2176 — November 25, 2025</itunes:title>
+      <description>So it's not like instant access, right?
+But at least I'm letting Facebook know who I am, what I'm interested in.
+Yeah, the Facebook—I mean, here's the thing.
+I'll fucking lay on the fucking friend requests.
+Like last night, bad idea to go friends, by the way, I learned.
+Don't go into your friends list because here's what I learned about suggestions.
+You can go into your friends list, but make sure you go to the suggestions tab, not their actual friends list.
+And some of those suggestions are just mutuals.
+Because here's the thing.
+Facebook suggests to you typically live accounts.
+Accounts that have been showing activity recently.
+And a lot of these friends may be dead.
+Not dead, but you know what I mean?
+Accounts.
+So I learned to go with Facebook's considerations, which means being more prone.
+I think it was last night's spree that just killed my ratio.
+Answer a few interview questions? Absolutely.
+Okay.
+Okay.
+Okay.
+
+Voice memo, November 25, 2025.</description>
+      <itunes:summary>So it's not like instant access, right?
+But at least I'm letting Facebook know who I am, what I'm interested in.
+Yeah, the Facebook—I mean, here's the thing.
+I'll fucking lay on the fucking friend requests.
+Like last night, bad idea to go friends, by the way, I learned.
+Don't go into your friends list because here's what I learned about suggestions.
+You can go into your friends list, but make sure you go to the suggestions tab, not their actual friends list.
+And some of those suggestions are just mutuals.
+Because here's the thing.
+Facebook suggests to you typically live accounts.
+Accounts that have been showing activity recently.
+And a lot of these friends may be dead.
+Not dead, but you know what I mean?
+Accounts.
+So I learned to go with Facebook's considerations, which means being more prone.
+I think it was last night's spree that just killed my ratio.
+Answer a few interview questions? Absolutely.
+Okay.
+Okay.
+Okay.
+
+Voice memo, November 25, 2025.</itunes:summary>
+      <pubDate>Wed, 26 Nov 2025 01:24:13 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm2176.mp4" length="19370744" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm2176</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>353</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>92</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
