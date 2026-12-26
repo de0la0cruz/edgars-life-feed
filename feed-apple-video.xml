@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 09:13:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:03:37 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -8685,6 +8685,51 @@ Voice memo, April 14, 2025.</itunes:summary>
       <itunes:episode>246</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>989</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1178 — April 13, 2025</title>
+      <itunes:title>Voice Memo 1178 — April 13, 2025</itunes:title>
+      <description>Today, April 11th, from 7 p.m.
+until April 12th at 1:05 p.m.—a.m., I mean—
+I sat down to record a lecture or an investigation
+or a research endeavor on the theme of penetration,
+domination, the divine, and the erotic.
+With such a vast topic at hand, I set about,
+in a voice-to-text transcording, to just investigate.
+And the resulting text has yet to be corrected
+in any way, shape, or form as to the myriad of spelling errors
+that resulted from a mishearing of the voice-to-text
+translation of me.
+Nevertheless, this constitutes the essence of the discourse
+that was held on that topic over a period of six hours
+straight without stopping.
+
+Voice memo, April 13, 2025.</description>
+      <itunes:summary>Today, April 11th, from 7 p.m.
+until April 12th at 1:05 p.m.—a.m., I mean—
+I sat down to record a lecture or an investigation
+or a research endeavor on the theme of penetration,
+domination, the divine, and the erotic.
+With such a vast topic at hand, I set about,
+in a voice-to-text transcording, to just investigate.
+And the resulting text has yet to be corrected
+in any way, shape, or form as to the myriad of spelling errors
+that resulted from a mishearing of the voice-to-text
+translation of me.
+Nevertheless, this constitutes the essence of the discourse
+that was held on that topic over a period of six hours
+straight without stopping.
+
+Voice memo, April 13, 2025.</itunes:summary>
+      <pubDate>Sun, 13 Apr 2025 05:20:03 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1178.mp4" length="11312227" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1178</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>352</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>71</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
