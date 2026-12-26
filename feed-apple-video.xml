@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 13:24:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:10:34 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -15067,6 +15067,87 @@ Voice memo, January 11, 2025.</itunes:summary>
       <itunes:episode>314</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>228</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 804 — January 11, 2025</title>
+      <itunes:title>Voice Memo 804 — January 11, 2025</itunes:title>
+      <description>Music as pure sound. When lyrics blur, the mind clears.
+My one assumption that went unsaid in my theory on music being a sound,
+in its best sense, was that it really strongly leans towards incoherence of vocals
+due to it being in a different language or being said in a distorted way.
+But generally myself referencing Afrobeats music,
+which, while I enjoy greatly, I don’t understand at all in terms of lyrics,
+and often it’s in dialects of Africa which I will never know or be able to comprehend,
+and thus will remain exquisite sounds to me only.
+And thus that is an assumption to be made.
+Another one that, as sort of a result of that, but not entirely,
+and close to it and akin to it, yet still separate,
+is a fact that the songs should be made—should be unknown to memory.
+A song that you know well will stand out and break the short—the sort of trance
+that it requires to be in, this sort of modulated feeling state of music-induced hypnosis.
+Of, by the way, hypnosis being an apt name for sleepiness,
+but not what’s happening here, which can be a heightened state of brilliance and clarity.
+So we should call it an optimist if we were to revert hypnosis and optimism
+in a very scientific and clinical sense, and psychological and physiological as well.
+And so just to note these two assumptions, since they do influence quite heavily the reading of it,
+since if in others’ minds it’s assumed that it could be any music that they’re familiar with or that they love,
+obviously they would probably go to their greatest hits or their most well-known,
+or the ones that they most resonate with.
+Then how could music be a sound when memory has enlanced itself so strongly
+with each of these songs, lyrics and sounds, that it’s really effectual transcendent self,
+that they’re already so potent, the hypnotic or optimistic,
+that they don’t need to be called sounds. They’re music.
+But I would even argue that this sense of music is listening to
+and engaging with the lyrics and the singing is in its delirious ecstasy and forgetting of self,
+transcending the bounds of rational comprehension of lyrics
+and entering into the bounds of sound or sonic sensation or feeling, at least,
+in the more heightened reproductions of music that are found in parties
+or in authentic expressions of strong emotion found in any various contexts.
+
+Voice memo, January 11, 2025.</description>
+      <itunes:summary>Music as pure sound. When lyrics blur, the mind clears.
+My one assumption that went unsaid in my theory on music being a sound,
+in its best sense, was that it really strongly leans towards incoherence of vocals
+due to it being in a different language or being said in a distorted way.
+But generally myself referencing Afrobeats music,
+which, while I enjoy greatly, I don’t understand at all in terms of lyrics,
+and often it’s in dialects of Africa which I will never know or be able to comprehend,
+and thus will remain exquisite sounds to me only.
+And thus that is an assumption to be made.
+Another one that, as sort of a result of that, but not entirely,
+and close to it and akin to it, yet still separate,
+is a fact that the songs should be made—should be unknown to memory.
+A song that you know well will stand out and break the short—the sort of trance
+that it requires to be in, this sort of modulated feeling state of music-induced hypnosis.
+Of, by the way, hypnosis being an apt name for sleepiness,
+but not what’s happening here, which can be a heightened state of brilliance and clarity.
+So we should call it an optimist if we were to revert hypnosis and optimism
+in a very scientific and clinical sense, and psychological and physiological as well.
+And so just to note these two assumptions, since they do influence quite heavily the reading of it,
+since if in others’ minds it’s assumed that it could be any music that they’re familiar with or that they love,
+obviously they would probably go to their greatest hits or their most well-known,
+or the ones that they most resonate with.
+Then how could music be a sound when memory has enlanced itself so strongly
+with each of these songs, lyrics and sounds, that it’s really effectual transcendent self,
+that they’re already so potent, the hypnotic or optimistic,
+that they don’t need to be called sounds. They’re music.
+But I would even argue that this sense of music is listening to
+and engaging with the lyrics and the singing is in its delirious ecstasy and forgetting of self,
+transcending the bounds of rational comprehension of lyrics
+and entering into the bounds of sound or sonic sensation or feeling, at least,
+in the more heightened reproductions of music that are found in parties
+or in authentic expressions of strong emotion found in any various contexts.
+
+Voice memo, January 11, 2025.</itunes:summary>
+      <pubDate>Sun, 12 Jan 2025 00:54:18 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm804.mp4" length="42077948" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm804</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>362</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>193</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
