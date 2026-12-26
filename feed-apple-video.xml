@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 08:13:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:10:36 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -16179,6 +16179,61 @@ Voice memo, January 12, 2021.</itunes:summary>
       <itunes:episode>340</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>8</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 462 — January 8, 2021</title>
+      <itunes:title>Voice Memo 462 — January 8, 2021</itunes:title>
+      <description>What I haven’t done is to just simply record myself talking or
+thinking, thinking that I’m talking.
+And what I will begin to therefore now do is to just simply do
+that.
+Simply do that.
+I guess if language will be without thought,
+then what is, then what is the point of talking?
+Then what is a point of talking?
+Then what is a point of talking?
+I don’t exactly know that, but if you could tell me then,
+fantastic, great, all is well.
+Simply benign, frankly sublime,
+ultra kind, may thee be divine,
+ultra fine, multi-binary.
+So,
+I guess I’ve not read anything to think on,
+but to think that it is without
+consequence that
+I don’t know.
+
+Voice memo, January 8, 2021.</description>
+      <itunes:summary>What I haven’t done is to just simply record myself talking or
+thinking, thinking that I’m talking.
+And what I will begin to therefore now do is to just simply do
+that.
+Simply do that.
+I guess if language will be without thought,
+then what is, then what is the point of talking?
+Then what is a point of talking?
+Then what is a point of talking?
+I don’t exactly know that, but if you could tell me then,
+fantastic, great, all is well.
+Simply benign, frankly sublime,
+ultra kind, may thee be divine,
+ultra fine, multi-binary.
+So,
+I guess I’ve not read anything to think on,
+but to think that it is without
+consequence that
+I don’t know.
+
+Voice memo, January 8, 2021.</itunes:summary>
+      <pubDate>Sat, 09 Jan 2021 01:42:31 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm462.mp4" length="19360140" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm462</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>350</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>114</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
