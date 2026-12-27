@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 07:08:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:45:52 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -334,6 +334,41 @@ Voice memo, January 29, 2026.</itunes:summary>
       <itunes:episode>281</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>34</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 2181 — November 27, 2025</title>
+      <itunes:title>Voice Memo 2181 — November 27, 2025</itunes:title>
+      <description>So, what are the objective goals that I’m looking for, looking to achieve?
+You know, if I wanted to set targets
+where I could, you know, like in space travel,
+you’ll, like, whirl around a planet to get velocity.
+I wanna roll around nodes of notoriety
+that Facebook has in place to warp speed, so to speak.
+Obviously not to that degree and extent,
+but to accelerate without more effort,
+if you know what I mean.
+
+Voice memo, November 27, 2025.</description>
+      <itunes:summary>So, what are the objective goals that I’m looking for, looking to achieve?
+You know, if I wanted to set targets
+where I could, you know, like in space travel,
+you’ll, like, whirl around a planet to get velocity.
+I wanna roll around nodes of notoriety
+that Facebook has in place to warp speed, so to speak.
+Obviously not to that degree and extent,
+but to accelerate without more effort,
+if you know what I mean.
+
+Voice memo, November 27, 2025.</itunes:summary>
+      <pubDate>Fri, 28 Nov 2025 03:01:39 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm2181.mp4" length="32674725" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm2181</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>394</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>192</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
