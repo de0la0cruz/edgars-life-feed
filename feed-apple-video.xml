@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 08:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:32:10 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -491,6 +491,53 @@ Voice memo, November 25, 2025.</itunes:summary>
       <guid isPermaLink="false">edgars-life-apple-video-vm2173</guid>
       <itunes:author>Edgar de la Cruz</itunes:author>
       <itunes:episode>291</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>76</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 2097 — November 3, 2025</title>
+      <itunes:title>Voice Memo 2097 — November 3, 2025</itunes:title>
+      <description>Okay, one moment.
+Okay.
+So, we live in a time
+where reproducibility
+technology has
+essentially made the individual
+more and more ephemeral.
+That would seem to be the case, right?
+Ultimately, technologization
+would lead to the awareness
+of pure types.
+It would be the system’s
+almost self-manifestation
+of its ontological organization
+as tech—
+
+Voice memo, November 3, 2025.</description>
+      <itunes:summary>Okay, one moment.
+Okay.
+So, we live in a time
+where reproducibility
+technology has
+essentially made the individual
+more and more ephemeral.
+That would seem to be the case, right?
+Ultimately, technologization
+would lead to the awareness
+of pure types.
+It would be the system’s
+almost self-manifestation
+of its ontological organization
+as tech—
+
+Voice memo, November 3, 2025.</itunes:summary>
+      <pubDate>Mon, 03 Nov 2025 16:02:03 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm2097.mp4" length="12765609" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm2097</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>396</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>76</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
