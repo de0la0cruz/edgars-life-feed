@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 10:46:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:54:48 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -22287,6 +22287,77 @@ Voice memo, December 7, 2024.</itunes:summary>
       <itunes:episode>312</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>91</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 765 — The Celebration</title>
+      <itunes:title>Voice Memo 765 — The Celebration</itunes:title>
+      <description>Celebration.
+The Celebration.
+No little thing it was for B. to come out,
+to wander about the picket fence of his house.
+Yes, although his trousers were out,
+and was a bit of a grouch,
+he did love the feel of the couch,
+so too often he stayed where the house provides shade.
+The living room hid his whiskers, it did.
+But today his snout was mucking about the starlit festival,
+for today was celebrated the feast of the town.
+So goes the tail of bothersome B.,
+whose feet did sting the jerking reaction
+of the small satisfaction of running away
+the children they did at the sight of his cane,
+that wooden bent frame of terrible oak.
+Bitter and old as was he, ’twas it told
+among the children that night that the twilight
+should shine brighter luminescence onto the minds
+of so un-moulded of minds as the goblins at night,
+which are apt to bite, with two near little marks,
+thus signals the sign of the heart-smitten youth
+with that terrible flu, the one prone to kill
+unless treated with milk, repeated young S.,
+as his hair is unkept, and flung all about.
+The girls did shout and laugh at him,
+thought he, who sat, drinking milk.
+
+The Celebration. Written and read by Edgar de la Cruz. Voice memo, November 19, 2024.</description>
+      <itunes:summary>Celebration.
+The Celebration.
+No little thing it was for B. to come out,
+to wander about the picket fence of his house.
+Yes, although his trousers were out,
+and was a bit of a grouch,
+he did love the feel of the couch,
+so too often he stayed where the house provides shade.
+The living room hid his whiskers, it did.
+But today his snout was mucking about the starlit festival,
+for today was celebrated the feast of the town.
+So goes the tail of bothersome B.,
+whose feet did sting the jerking reaction
+of the small satisfaction of running away
+the children they did at the sight of his cane,
+that wooden bent frame of terrible oak.
+Bitter and old as was he, ’twas it told
+among the children that night that the twilight
+should shine brighter luminescence onto the minds
+of so un-moulded of minds as the goblins at night,
+which are apt to bite, with two near little marks,
+thus signals the sign of the heart-smitten youth
+with that terrible flu, the one prone to kill
+unless treated with milk, repeated young S.,
+as his hair is unkept, and flung all about.
+The girls did shout and laugh at him,
+thought he, who sat, drinking milk.
+
+The Celebration. Written and read by Edgar de la Cruz. Voice memo, November 19, 2024.</itunes:summary>
+      <pubDate>Wed, 20 Nov 2024 02:22:47 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm765.mp4" length="16707196" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm765</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>398</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>76</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
