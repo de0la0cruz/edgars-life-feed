@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 07:45:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:32:05 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -11997,6 +11997,39 @@ Voice memo, April 11, 2025.</itunes:summary>
       <itunes:episode>196</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>3</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 1152 — April 11, 2025</title>
+      <itunes:title>Voice Memo 1152 — April 11, 2025</itunes:title>
+      <description>Fridays, declaration of independence.
+Fridays are for old-school rap of the ’90s.
+Why the ’90s?
+The ’90s were an epoch of rap creation.
+It should be hearkened to, not as a nostalgia,
+but as a moment.
+Did we get the response
+from ChatG—
+
+Voice memo, April 11, 2025.</description>
+      <itunes:summary>Fridays, declaration of independence.
+Fridays are for old-school rap of the ’90s.
+Why the ’90s?
+The ’90s were an epoch of rap creation.
+It should be hearkened to, not as a nostalgia,
+but as a moment.
+Did we get the response
+from ChatG—
+
+Voice memo, April 11, 2025.</itunes:summary>
+      <pubDate>Fri, 11 Apr 2025 22:26:00 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm1152.mp4" length="5262837" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm1152</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>395</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>25</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
