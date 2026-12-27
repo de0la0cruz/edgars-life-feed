@@ -12,7 +12,7 @@
     <itunes:summary>Edgar's Life — voice memos recorded by Edgar de la Cruz since 2016, published in the order they were recorded. Philosophy, theology, language, love, and the passing days, in English, Spanish and French.</itunes:summary>
     <language>en</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 06:38:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:53:51 GMT</lastBuildDate>
     <itunes:author>Edgar de la Cruz</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
@@ -23712,6 +23712,81 @@ Nota de voz, 11 de agosto de 2019. Edgar de la Cruz, Feliz edades.</itunes:summa
       <itunes:episode>299</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>101</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
+    </item>
+    <item>
+      <title>Voice Memo 281 — July 29, 2019</title>
+      <itunes:title>Voice Memo 281 — July 29, 2019</itunes:title>
+      <description>Giacomo Leopardi.
+Intermittenza morale.
+Passione e qualità morali intermittenti.
+Aggiungerò che quest’odiosa passione, l’avarizia,
+provenendo sovente dalla debolezza della nostra costituzione,
+avviene che la infermità corporale talvolta la sviluppino.
+Una dama che per sei mesi dell’anno
+era soggetta ai vapori e alla malancolia,
+va pur anche durante quel tempo di una sordida parsimonia.
+Ma come appena le funzioni corporee ripigliavano la loro armonia,
+e lei si faceva adorare per la sua grande generosità.
+Alibert.
+Questa osservazione si può sommamente estendere.
+Sommamente estendere.
+Ciascuno di noi, se ben osserva,
+troverà in questa siffatta intermittenza.
+Io, inclinato all’egoismo perché debole e infermo,
+sono mi— mo— mille volte più egoista
+l’inverno che la buona stagioni,
+nella malizia che nella buona salute e nella confidenza dell’avvenire.
+Più aperto alla compassione e facile ad interessarmi per gli altri,
+prendere il loro soccorso quando qualche successo
+mi ha fatto confidente di me medesimo,
+o lieto che quando avvilito, meccanocolico.
+Quante cose poi non si potrebbe dire sopra questa medesima intermittenza,
+considerata non nelle qualità, ma nelle facoltà
+intellettuali e sociali, sia ingenite, sia acquiste?
+
+Reading of Giacomo Leopardi’s Zibaldone, “Intermittenza morale” (Recanati, December 10, 1826), manuscript page 4231. The passage credits Jean-Louis Alibert.
+
+Voice memo, July 29, 2019.</description>
+      <itunes:summary>Giacomo Leopardi.
+Intermittenza morale.
+Passione e qualità morali intermittenti.
+Aggiungerò che quest’odiosa passione, l’avarizia,
+provenendo sovente dalla debolezza della nostra costituzione,
+avviene che la infermità corporale talvolta la sviluppino.
+Una dama che per sei mesi dell’anno
+era soggetta ai vapori e alla malancolia,
+va pur anche durante quel tempo di una sordida parsimonia.
+Ma come appena le funzioni corporee ripigliavano la loro armonia,
+e lei si faceva adorare per la sua grande generosità.
+Alibert.
+Questa osservazione si può sommamente estendere.
+Sommamente estendere.
+Ciascuno di noi, se ben osserva,
+troverà in questa siffatta intermittenza.
+Io, inclinato all’egoismo perché debole e infermo,
+sono mi— mo— mille volte più egoista
+l’inverno che la buona stagioni,
+nella malizia che nella buona salute e nella confidenza dell’avvenire.
+Più aperto alla compassione e facile ad interessarmi per gli altri,
+prendere il loro soccorso quando qualche successo
+mi ha fatto confidente di me medesimo,
+o lieto che quando avvilito, meccanocolico.
+Quante cose poi non si potrebbe dire sopra questa medesima intermittenza,
+considerata non nelle qualità, ma nelle facoltà
+intellettuali e sociali, sia ingenite, sia acquiste?
+
+Reading of Giacomo Leopardi’s Zibaldone, “Intermittenza morale” (Recanati, December 10, 1826), manuscript page 4231. The passage credits Jean-Louis Alibert.
+
+Voice memo, July 29, 2019.</itunes:summary>
+      <pubDate>Mon, 29 Jul 2019 22:43:26 +0000</pubDate>
+      <enclosure url="https://github.com/de0la0cruz/edgars-life-feed/releases/download/v1-batch1/edgars-life-vm281.mp4" length="26255829" type="video/mp4"/>
+      <guid isPermaLink="false">edgars-life-apple-video-vm281</guid>
+      <itunes:author>Edgar de la Cruz</itunes:author>
+      <itunes:episode>392</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>120</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://de0la0cruz.github.io/edgars-life-feed/cover.jpg"/>
     </item>
